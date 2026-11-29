@@ -1,7 +1,23 @@
 {
-  "lastUpdated": "2026-11-28T11:33:47.982079-05:00",
-  "lastUpdatedDisplay": "Nov 28, 2026 11:33 AM ET",
+  "lastUpdated": "2026-11-28T20:00:21.043077-05:00",
+  "lastUpdatedDisplay": "Nov 28, 2026 08:00 PM ET",
   "recentChanges": [
+    {
+      "ticker": "MTPLF",
+      "token": "BTC",
+      "date": "2026-11-29",
+      "tokens": 44000,
+      "change": 0,
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $183.00, mNAV: 0.68x. Source: https://treasury.strive.com/?tab=home"
+    },
+    {
+      "ticker": "ASST",
+      "token": "BTC",
+      "date": "2026-11-29",
+      "tokens": 43403,
+      "change": 0,
+      "summary": "ASST holds 43,403 Bitcoin in treasury. Share price: $15.59, mNAV: 0.79x. Source: https://treasury.strive.com/?tab=home"
+    },
     {
       "ticker": "MTPLF",
       "token": "BTC",
@@ -65,22 +81,6 @@
       "tokens": 43403,
       "change": 0,
       "summary": "ASST holds 43,403 Bitcoin in treasury. Share price: $14.95, mNAV: 0.73x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "MTPLF",
-      "token": "BTC",
-      "date": "2026-11-27",
-      "tokens": 44000,
-      "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $180.00, mNAV: 0.66x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "ASST",
-      "token": "BTC",
-      "date": "2026-11-27",
-      "tokens": 43403,
-      "change": 0,
-      "summary": "ASST holds 43,403 Bitcoin in treasury. Share price: $14.95, mNAV: 0.74x. Source: https://treasury.strive.com/?tab=home"
     }
   ],
   "tokenConfig": {
@@ -439,7 +439,7 @@
         "analytics": {
           "totalBtc": 851305.0,
           "sharePrice": 81.62,
-          "mNAV": 0.7407596178018275,
+          "mNAV": 0.7424314063910047,
           "btcYieldYtd": -4.920378490653127,
           "marketCap": 35065663000.060005
         },
@@ -538,7 +538,7 @@
         "name": "Metaplanet",
         "notes": "Japan TSE - No SEC",
         "tokens": 44000,
-        "lastUpdate": "2026-11-28",
+        "lastUpdate": "2026-11-29",
         "change": 0,
         "cik": "",
         "irUrl": "https://metaplanet.jp/en/shareholders/disclosures",
@@ -551,7 +551,7 @@
         "status": "ok",
         "lastChecked": "2026-01-27T19:33:00.751072",
         "alertUrl": "https://treasury.strive.com/?tab=home",
-        "alertDate": "2026-11-28",
+        "alertDate": "2026-11-29",
         "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $183.00, mNAV: 0.68x. Source: https://treasury.",
         "lastSecUpdate": "2026-02-19",
         "filings": [
@@ -659,7 +659,7 @@
         "analytics": {
           "totalBtc": 44000.0,
           "sharePrice": 183.00000000000003,
-          "mNAV": 0.6772593460541626,
+          "mNAV": 0.6787878236053644,
           "btcYieldYtd": 18.469217970049918,
           "marketCap": 1439484086.800515
         },
@@ -669,7 +669,7 @@
         "ticker": "ASST",
         "name": "Strive",
         "tokens": 43403,
-        "lastUpdate": "2026-11-28",
+        "lastUpdate": "2026-11-29",
         "change": 0,
         "cik": "0001855631",
         "irUrl": "https://investors.strive.com/overview/default.aspx",
@@ -684,7 +684,7 @@
         "lastErrorTime": "2026-01-20T18:11:08.617945",
         "lastChecked": "2026-01-27T19:33:00.993937",
         "alertUrl": "https://treasury.strive.com/?tab=home",
-        "alertDate": "2026-11-28",
+        "alertDate": "2026-11-29",
         "alertNote": "ASST holds 43,403 Bitcoin in treasury. Share price: $15.59, mNAV: 0.79x. Source: https://treasury.st",
         "lastSecUpdate": "2026-02-19",
         "filings": [
@@ -792,7 +792,7 @@
         "analytics": {
           "totalBtc": 43403.0,
           "sharePrice": 15.59,
-          "mNAV": 0.785942064982974,
+          "mNAV": 0.7877158238980346,
           "btcYieldYtd": 95.90866400563513,
           "marketCap": 1985091989.31
         },
@@ -4126,20 +4126,6 @@
       "indexUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/",
       "accession": "0001050446-26-000060",
       "status": "reported"
-    },
-    {
-      "ticker": "MSTR",
-      "name": "Strategy",
-      "token": "BTC",
-      "type": "8-K",
-      "items": "2.02,5.02,7.01,9.01",
-      "date": "2026-10-29",
-      "quarter": "Q3 FY2026",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261026.htm",
-      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/",
-      "accession": "0001050446-26-000047",
-      "status": "reported",
-      "pressReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm"
     }
   ]
 }
