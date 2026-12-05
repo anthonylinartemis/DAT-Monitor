@@ -1,7 +1,23 @@
 {
-  "lastUpdated": "2026-12-05T00:42:42.568004-05:00",
-  "lastUpdatedDisplay": "Dec 05, 2026 12:42 AM ET",
+  "lastUpdated": "2026-12-05T11:45:44.355314-05:00",
+  "lastUpdatedDisplay": "Dec 05, 2026 11:45 AM ET",
   "recentChanges": [
+    {
+      "ticker": "MTPLF",
+      "token": "BTC",
+      "date": "2026-12-05",
+      "tokens": 44000,
+      "change": 0,
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $140.00, mNAV: 0.73x. Source: https://treasury.strive.com/?tab=home"
+    },
+    {
+      "ticker": "ASST",
+      "token": "BTC",
+      "date": "2026-12-05",
+      "tokens": 43452,
+      "change": 0,
+      "summary": "ASST holds 43,452 Bitcoin in treasury. Share price: $10.35, mNAV: 0.74x. Source: https://treasury.strive.com/?tab=home"
+    },
     {
       "ticker": "MTPLF",
       "token": "BTC",
@@ -65,22 +81,6 @@
       "tokens": 43452,
       "change": 0,
       "summary": "ASST holds 43,452 Bitcoin in treasury. Share price: $12.63, mNAV: 0.71x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "MTPLF",
-      "token": "BTC",
-      "date": "2026-12-02",
-      "tokens": 44000,
-      "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $172.00, mNAV: 0.63x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "ASST",
-      "token": "BTC",
-      "date": "2026-12-02",
-      "tokens": 43452,
-      "change": 0,
-      "summary": "ASST holds 43,452 Bitcoin in treasury. Share price: $15.50, mNAV: 0.78x. Source: https://treasury.strive.com/?tab=home"
     }
   ],
   "tokenConfig": {
@@ -439,7 +439,7 @@
         "analytics": {
           "totalBtc": 852500.0,
           "sharePrice": 64.4,
-          "mNAV": 0.7709953933347774,
+          "mNAV": 0.8238874904063387,
           "btcYieldYtd": -4.839346616406391,
           "marketCap": 27685840590.800003
         },
@@ -552,7 +552,7 @@
         "lastChecked": "2026-01-27T19:33:00.751072",
         "alertUrl": "https://treasury.strive.com/?tab=home",
         "alertDate": "2026-12-05",
-        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $140.00, mNAV: 0.68x. Source: https://treasury.",
+        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $140.00, mNAV: 0.73x. Source: https://treasury.",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -659,7 +659,7 @@
         "analytics": {
           "totalBtc": 44000.0,
           "sharePrice": 140.0,
-          "mNAV": 0.679135224236277,
+          "mNAV": 0.7257254976873978,
           "btcYieldYtd": 18.469217970049918,
           "marketCap": 1093334678.9876
         },
@@ -685,7 +685,7 @@
         "lastChecked": "2026-01-27T19:33:00.993937",
         "alertUrl": "https://treasury.strive.com/?tab=home",
         "alertDate": "2026-12-05",
-        "alertNote": "ASST holds 43,452 Bitcoin in treasury. Share price: $10.35, mNAV: 0.69x. Source: https://treasury.st",
+        "alertNote": "ASST holds 43,452 Bitcoin in treasury. Share price: $10.35, mNAV: 0.74x. Source: https://treasury.st",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -792,7 +792,7 @@
         "analytics": {
           "totalBtc": 43452.0,
           "sharePrice": 10.345,
-          "mNAV": 0.6896964597876997,
+          "mNAV": 0.7370112588336692,
           "btcYieldYtd": 95.57994834468185,
           "marketCap": 1321021689.075
         },
