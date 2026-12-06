@@ -1,7 +1,31 @@
 {
-  "lastUpdated": "2026-12-06T07:49:36.515940-05:00",
-  "lastUpdatedDisplay": "Dec 06, 2026 07:49 AM ET",
+  "lastUpdated": "2026-12-06T17:35:34.621601-05:00",
+  "lastUpdatedDisplay": "Dec 06, 2026 05:35 PM ET",
   "recentChanges": [
+    {
+      "ticker": "PURR",
+      "token": "HYPE",
+      "date": "2026-12-06",
+      "tokens": 3000000,
+      "change": 0,
+      "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
+    },
+    {
+      "ticker": "MTPLF",
+      "token": "BTC",
+      "date": "2026-12-06",
+      "tokens": 44000,
+      "change": 0,
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $140.00, mNAV: 0.66x. Source: https://treasury.strive.com/?tab=home"
+    },
+    {
+      "ticker": "ASST",
+      "token": "BTC",
+      "date": "2026-12-06",
+      "tokens": 43452,
+      "change": 0,
+      "summary": "ASST holds 43,452 Bitcoin in treasury. Share price: $10.35, mNAV: 0.67x. Source: https://treasury.strive.com/?tab=home"
+    },
     {
       "ticker": "PURR",
       "token": "HYPE",
@@ -57,30 +81,6 @@
       "tokens": 44000,
       "change": 0,
       "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $140.00, mNAV: 0.73x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "ASST",
-      "token": "BTC",
-      "date": "2026-12-05",
-      "tokens": 43452,
-      "change": 0,
-      "summary": "ASST holds 43,452 Bitcoin in treasury. Share price: $10.35, mNAV: 0.74x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "MTPLF",
-      "token": "BTC",
-      "date": "2026-12-05",
-      "tokens": 44000,
-      "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $140.00, mNAV: 0.68x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "ASST",
-      "token": "BTC",
-      "date": "2026-12-05",
-      "tokens": 43452,
-      "change": 0,
-      "summary": "ASST holds 43,452 Bitcoin in treasury. Share price: $10.35, mNAV: 0.69x. Source: https://treasury.strive.com/?tab=home"
     }
   ],
   "tokenConfig": {
@@ -439,7 +439,7 @@
         "analytics": {
           "totalBtc": 852500.0,
           "sharePrice": 64.4,
-          "mNAV": 0.7694527848209978,
+          "mNAV": 0.7512344021357583,
           "btcYieldYtd": -4.839346616406391,
           "marketCap": 27685840590.800003
         },
@@ -552,7 +552,7 @@
         "lastChecked": "2026-01-27T19:33:00.751072",
         "alertUrl": "https://treasury.strive.com/?tab=home",
         "alertDate": "2026-12-06",
-        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $140.00, mNAV: 0.68x. Source: https://treasury.",
+        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $140.00, mNAV: 0.66x. Source: https://treasury.",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -659,9 +659,9 @@
         "analytics": {
           "totalBtc": 44000.0,
           "sharePrice": 140.0,
-          "mNAV": 0.6777764096597292,
+          "mNAV": 0.6621765446540746,
           "btcYieldYtd": 18.469217970049918,
-          "marketCap": 1093334678.9876
+          "marketCap": 1094074701.3346317
         },
         "alertSource": "dashboard"
       },
@@ -685,7 +685,7 @@
         "lastChecked": "2026-01-27T19:33:00.993937",
         "alertUrl": "https://treasury.strive.com/?tab=home",
         "alertDate": "2026-12-06",
-        "alertNote": "ASST holds 43,452 Bitcoin in treasury. Share price: $10.35, mNAV: 0.69x. Source: https://treasury.st",
+        "alertNote": "ASST holds 43,452 Bitcoin in treasury. Share price: $10.35, mNAV: 0.67x. Source: https://treasury.st",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -792,7 +792,7 @@
         "analytics": {
           "totalBtc": 43452.0,
           "sharePrice": 10.345,
-          "mNAV": 0.6883165142783103,
+          "mNAV": 0.672019200248042,
           "btcYieldYtd": 95.57994834468185,
           "marketCap": 1321021689.075
         },
