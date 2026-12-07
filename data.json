@@ -1,7 +1,31 @@
 {
-  "lastUpdated": "2026-12-06T17:35:34.621601-05:00",
-  "lastUpdatedDisplay": "Dec 06, 2026 05:35 PM ET",
+  "lastUpdated": "2026-12-07T00:48:23.429052-05:00",
+  "lastUpdatedDisplay": "Dec 07, 2026 12:48 AM ET",
   "recentChanges": [
+    {
+      "ticker": "PURR",
+      "token": "HYPE",
+      "date": "2026-12-07",
+      "tokens": 3000000,
+      "change": 0,
+      "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
+    },
+    {
+      "ticker": "MTPLF",
+      "token": "BTC",
+      "date": "2026-12-07",
+      "tokens": 44000,
+      "change": 0,
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $121.00, mNAV: 0.55x. Source: https://treasury.strive.com/?tab=home"
+    },
+    {
+      "ticker": "ASST",
+      "token": "BTC",
+      "date": "2026-12-07",
+      "tokens": 43452,
+      "change": 0,
+      "summary": "ASST holds 43,452 Bitcoin in treasury. Share price: $10.35, mNAV: 0.65x. Source: https://treasury.strive.com/?tab=home"
+    },
     {
       "ticker": "PURR",
       "token": "HYPE",
@@ -57,30 +81,6 @@
       "tokens": 3000000,
       "change": 0,
       "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
-    },
-    {
-      "ticker": "MTPLF",
-      "token": "BTC",
-      "date": "2026-12-06",
-      "tokens": 44000,
-      "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $140.00, mNAV: 0.71x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "ASST",
-      "token": "BTC",
-      "date": "2026-12-06",
-      "tokens": 43452,
-      "change": 0,
-      "summary": "ASST holds 43,452 Bitcoin in treasury. Share price: $10.35, mNAV: 0.72x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "MTPLF",
-      "token": "BTC",
-      "date": "2026-12-05",
-      "tokens": 44000,
-      "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $140.00, mNAV: 0.73x. Source: https://treasury.strive.com/?tab=home"
     }
   ],
   "tokenConfig": {
@@ -439,7 +439,7 @@
         "analytics": {
           "totalBtc": 852500.0,
           "sharePrice": 64.4,
-          "mNAV": 0.7512344021357583,
+          "mNAV": 0.7290678245553417,
           "btcYieldYtd": -4.839346616406391,
           "marketCap": 27685840590.800003
         },
@@ -538,7 +538,7 @@
         "name": "Metaplanet",
         "notes": "Japan TSE - No SEC",
         "tokens": 44000,
-        "lastUpdate": "2026-12-06",
+        "lastUpdate": "2026-12-07",
         "change": 0,
         "cik": "",
         "irUrl": "https://metaplanet.jp/en/shareholders/disclosures",
@@ -551,8 +551,8 @@
         "status": "ok",
         "lastChecked": "2026-01-27T19:33:00.751072",
         "alertUrl": "https://treasury.strive.com/?tab=home",
-        "alertDate": "2026-12-06",
-        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $140.00, mNAV: 0.66x. Source: https://treasury.",
+        "alertDate": "2026-12-07",
+        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $121.00, mNAV: 0.55x. Source: https://treasury.",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -658,10 +658,10 @@
         ],
         "analytics": {
           "totalBtc": 44000.0,
-          "sharePrice": 140.0,
-          "mNAV": 0.6621765446540746,
+          "sharePrice": 121.0,
+          "mNAV": 0.5547212640502663,
           "btcYieldYtd": 18.469217970049918,
-          "marketCap": 1094074701.3346317
+          "marketCap": 944399029.442665
         },
         "alertSource": "dashboard"
       },
@@ -669,7 +669,7 @@
         "ticker": "ASST",
         "name": "Strive",
         "tokens": 43452,
-        "lastUpdate": "2026-12-06",
+        "lastUpdate": "2026-12-07",
         "change": 0,
         "cik": "0001855631",
         "irUrl": "https://investors.strive.com/overview/default.aspx",
@@ -684,8 +684,8 @@
         "lastErrorTime": "2026-01-20T18:11:08.617945",
         "lastChecked": "2026-01-27T19:33:00.993937",
         "alertUrl": "https://treasury.strive.com/?tab=home",
-        "alertDate": "2026-12-06",
-        "alertNote": "ASST holds 43,452 Bitcoin in treasury. Share price: $10.35, mNAV: 0.67x. Source: https://treasury.st",
+        "alertDate": "2026-12-07",
+        "alertNote": "ASST holds 43,452 Bitcoin in treasury. Share price: $10.35, mNAV: 0.65x. Source: https://treasury.st",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -792,7 +792,7 @@
         "analytics": {
           "totalBtc": 43452.0,
           "sharePrice": 10.345,
-          "mNAV": 0.672019200248042,
+          "mNAV": 0.6521900155149182,
           "btcYieldYtd": 95.57994834468185,
           "marketCap": 1321021689.075
         },
@@ -1986,7 +1986,7 @@
         "name": "Hyperliquid Strategies",
         "notes": "fka Sonnet Bio",
         "tokens": 3000000,
-        "lastUpdate": "2026-12-06",
+        "lastUpdate": "2026-12-07",
         "change": 0,
         "cik": "0002078856",
         "irUrl": "https://www.sonnetbio.com/investors/news-events",
@@ -2018,7 +2018,7 @@
           }
         ],
         "alertUrl": "https://www.hypestrat.xyz/dashboard",
-        "alertDate": "2026-12-06",
+        "alertDate": "2026-12-07",
         "alertNote": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard",
         "alertSource": "dashboard",
         "lastSecUpdate": "2026-03-01"
@@ -2393,15 +2393,6 @@
       "date": "2026-11-10",
       "sourcePage": "https://www.globenewswire.com/search/tag/BTCS",
       "discoveredAt": "2026-11-15T20:44:05.459625"
-    },
-    {
-      "ticker": "ASST",
-      "token": "BTC",
-      "title": "Strive, Inc. Announces Third Quarter 2026 Financial Results",
-      "url": "https://www.globenewswire.com/news-release/2026/11/06/3397482/0/en/strive-inc-announces-third-quarter-2026-financial-results.html",
-      "date": "2026-11-06",
-      "sourcePage": "https://www.globenewswire.com/search/tag/ASST",
-      "discoveredAt": "2026-11-15T20:43:59.046775"
     },
     {
       "ticker": "BTCS",
@@ -4057,32 +4048,6 @@
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1829311/000162828026072846/bmnr-20260831.htm",
       "indexUrl": "https://www.sec.gov/Archives/edgar/data/1829311/000162828026072846/",
       "accession": "0001628280-26-072846",
-      "status": "reported"
-    },
-    {
-      "ticker": "FGNX",
-      "name": "FG Nexus",
-      "token": "ETH",
-      "type": "10-Q",
-      "items": "",
-      "date": "2026-11-06",
-      "quarter": "Q3 FY2026",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1591890/000149315226050524/form10-q.htm",
-      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1591890/000149315226050524/",
-      "accession": "0001493152-26-050524",
-      "status": "reported"
-    },
-    {
-      "ticker": "STSS",
-      "name": "Sharps Technology",
-      "token": "SOL",
-      "type": "10-Q",
-      "items": "",
-      "date": "2026-11-06",
-      "quarter": "Q3 FY2026",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1737995/000149315226050470/form10-q.htm",
-      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1737995/000149315226050470/",
-      "accession": "0001493152-26-050470",
       "status": "reported"
     }
   ]
