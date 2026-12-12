@@ -1,7 +1,31 @@
 {
-  "lastUpdated": "2026-12-11T23:58:50.766866-05:00",
-  "lastUpdatedDisplay": "Dec 11, 2026 11:58 PM ET",
+  "lastUpdated": "2026-12-12T18:37:29.323080-05:00",
+  "lastUpdatedDisplay": "Dec 12, 2026 06:37 PM ET",
   "recentChanges": [
+    {
+      "ticker": "PURR",
+      "token": "HYPE",
+      "date": "2026-12-12",
+      "tokens": 3000000,
+      "change": 0,
+      "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
+    },
+    {
+      "ticker": "MTPLF",
+      "token": "BTC",
+      "date": "2026-12-12",
+      "tokens": 44000,
+      "change": 0,
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $126.00, mNAV: 0.58x. Source: https://treasury.strive.com/?tab=home"
+    },
+    {
+      "ticker": "ASST",
+      "token": "BTC",
+      "date": "2026-12-12",
+      "tokens": 43542,
+      "change": 0,
+      "summary": "ASST holds 43,542 Bitcoin in treasury. Share price: $8.58, mNAV: 0.54x. Source: https://treasury.strive.com/?tab=home"
+    },
     {
       "ticker": "PURR",
       "token": "HYPE",
@@ -57,30 +81,6 @@
       "tokens": 97998,
       "change": -57229,
       "summary": "EX-99.1 2 ea031503201ex99-1.htm PRESS RELEASE, DATED DECEMBER 10, 2026 Exhibit 99.1 &nbsp; &nbsp; &nbsp; Bit Digital, Inc. Fully Repays Galaxy Loan &nbsp; Company reduces outstanding Galaxy borrowings"
-    },
-    {
-      "ticker": "PURR",
-      "token": "HYPE",
-      "date": "2026-12-10",
-      "tokens": 3000000,
-      "change": 0,
-      "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
-    },
-    {
-      "ticker": "MTPLF",
-      "token": "BTC",
-      "date": "2026-12-10",
-      "tokens": 44000,
-      "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $143.00, mNAV: 0.66x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "ASST",
-      "token": "BTC",
-      "date": "2026-12-10",
-      "tokens": 43542,
-      "change": 0,
-      "summary": "ASST holds 43,542 Bitcoin in treasury. Share price: $9.51, mNAV: 0.60x. Source: https://treasury.strive.com/?tab=home"
     }
   ],
   "tokenConfig": {
@@ -439,7 +439,7 @@
         "analytics": {
           "totalBtc": 853000.0,
           "sharePrice": 60.16,
-          "mNAV": 0.6970655859728973,
+          "mNAV": 0.6884719152899575,
           "btcYieldYtd": -5.679924096725389,
           "marketCap": 26126027796.48
         },
@@ -659,7 +659,7 @@
         "analytics": {
           "totalBtc": 44000.0,
           "sharePrice": 126.0,
-          "mNAV": 0.5840715055282166,
+          "mNAV": 0.5768708657680527,
           "btcYieldYtd": 18.469217970049918,
           "marketCap": 980204421.849912
         },
@@ -685,7 +685,7 @@
         "lastChecked": "2026-01-27T19:33:00.993937",
         "alertUrl": "https://treasury.strive.com/?tab=home",
         "alertDate": "2026-12-12",
-        "alertNote": "ASST holds 43,542 Bitcoin in treasury. Share price: $8.58, mNAV: 0.55x. Source: https://treasury.str",
+        "alertNote": "ASST holds 43,542 Bitcoin in treasury. Share price: $8.58, mNAV: 0.54x. Source: https://treasury.str",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -792,7 +792,7 @@
         "analytics": {
           "totalBtc": 43542.0,
           "sharePrice": 8.58,
-          "mNAV": 0.5482592212627408,
+          "mNAV": 0.541500087988587,
           "btcYieldYtd": 95.7501760976755,
           "marketCap": 1096986762.3
         },
