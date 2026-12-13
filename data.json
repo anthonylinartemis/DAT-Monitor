@@ -1,7 +1,31 @@
 {
-  "lastUpdated": "2026-12-12T18:37:29.323080-05:00",
-  "lastUpdatedDisplay": "Dec 12, 2026 06:37 PM ET",
+  "lastUpdated": "2026-12-13T06:17:27.831575-05:00",
+  "lastUpdatedDisplay": "Dec 13, 2026 06:17 AM ET",
   "recentChanges": [
+    {
+      "ticker": "PURR",
+      "token": "HYPE",
+      "date": "2026-12-13",
+      "tokens": 3000000,
+      "change": 0,
+      "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
+    },
+    {
+      "ticker": "MTPLF",
+      "token": "BTC",
+      "date": "2026-12-13",
+      "tokens": 44000,
+      "change": 0,
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $126.00, mNAV: 0.57x. Source: https://treasury.strive.com/?tab=home"
+    },
+    {
+      "ticker": "ASST",
+      "token": "BTC",
+      "date": "2026-12-13",
+      "tokens": 43542,
+      "change": 0,
+      "summary": "ASST holds 43,542 Bitcoin in treasury. Share price: $8.58, mNAV: 0.54x. Source: https://treasury.strive.com/?tab=home"
+    },
     {
       "ticker": "PURR",
       "token": "HYPE",
@@ -57,30 +81,6 @@
       "tokens": 3000000,
       "change": 0,
       "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
-    },
-    {
-      "ticker": "MTPLF",
-      "token": "BTC",
-      "date": "2026-12-11",
-      "tokens": 44000,
-      "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $126.00, mNAV: 0.59x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "ASST",
-      "token": "BTC",
-      "date": "2026-12-11",
-      "tokens": 43542,
-      "change": 0,
-      "summary": "ASST holds 43,542 Bitcoin in treasury. Share price: $9.35, mNAV: 0.60x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "BTBT",
-      "token": "ETH",
-      "date": "2026-12-11",
-      "tokens": 97998,
-      "change": -57229,
-      "summary": "EX-99.1 2 ea031503201ex99-1.htm PRESS RELEASE, DATED DECEMBER 10, 2026 Exhibit 99.1 &nbsp; &nbsp; &nbsp; Bit Digital, Inc. Fully Repays Galaxy Loan &nbsp; Company reduces outstanding Galaxy borrowings"
     }
   ],
   "tokenConfig": {
@@ -439,7 +439,7 @@
         "analytics": {
           "totalBtc": 853000.0,
           "sharePrice": 60.16,
-          "mNAV": 0.6884719152899575,
+          "mNAV": 0.6857642621058962,
           "btcYieldYtd": -5.679924096725389,
           "marketCap": 26126027796.48
         },
@@ -538,7 +538,7 @@
         "name": "Metaplanet",
         "notes": "Japan TSE - No SEC",
         "tokens": 44000,
-        "lastUpdate": "2026-12-12",
+        "lastUpdate": "2026-12-13",
         "change": 0,
         "cik": "",
         "irUrl": "https://metaplanet.jp/en/shareholders/disclosures",
@@ -551,8 +551,8 @@
         "status": "ok",
         "lastChecked": "2026-01-27T19:33:00.751072",
         "alertUrl": "https://treasury.strive.com/?tab=home",
-        "alertDate": "2026-12-12",
-        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $126.00, mNAV: 0.58x. Source: https://treasury.",
+        "alertDate": "2026-12-13",
+        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $126.00, mNAV: 0.57x. Source: https://treasury.",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -659,7 +659,7 @@
         "analytics": {
           "totalBtc": 44000.0,
           "sharePrice": 126.0,
-          "mNAV": 0.5768708657680527,
+          "mNAV": 0.5746021221899923,
           "btcYieldYtd": 18.469217970049918,
           "marketCap": 980204421.849912
         },
@@ -669,7 +669,7 @@
         "ticker": "ASST",
         "name": "Strive",
         "tokens": 43542,
-        "lastUpdate": "2026-12-12",
+        "lastUpdate": "2026-12-13",
         "change": 0,
         "cik": "0001855631",
         "irUrl": "https://investors.strive.com/overview/default.aspx",
@@ -684,7 +684,7 @@
         "lastErrorTime": "2026-01-20T18:11:08.617945",
         "lastChecked": "2026-01-27T19:33:00.993937",
         "alertUrl": "https://treasury.strive.com/?tab=home",
-        "alertDate": "2026-12-12",
+        "alertDate": "2026-12-13",
         "alertNote": "ASST holds 43,542 Bitcoin in treasury. Share price: $8.58, mNAV: 0.54x. Source: https://treasury.str",
         "lastSecUpdate": "2026-02-19",
         "filings": [
@@ -792,7 +792,7 @@
         "analytics": {
           "totalBtc": 43542.0,
           "sharePrice": 8.58,
-          "mNAV": 0.541500087988587,
+          "mNAV": 0.539370452189581,
           "btcYieldYtd": 95.7501760976755,
           "marketCap": 1096986762.3
         },
@@ -2010,7 +2010,7 @@
         "name": "Hyperliquid Strategies",
         "notes": "fka Sonnet Bio",
         "tokens": 3000000,
-        "lastUpdate": "2026-12-12",
+        "lastUpdate": "2026-12-13",
         "change": 0,
         "cik": "0002078856",
         "irUrl": "https://www.sonnetbio.com/investors/news-events",
@@ -2042,7 +2042,7 @@
           }
         ],
         "alertUrl": "https://www.hypestrat.xyz/dashboard",
-        "alertDate": "2026-12-12",
+        "alertDate": "2026-12-13",
         "alertNote": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard",
         "alertSource": "dashboard",
         "lastSecUpdate": "2026-03-01"
@@ -2399,15 +2399,6 @@
       "date": "2026-11-13",
       "sourcePage": "https://xxi.money/",
       "discoveredAt": "2026-11-13T15:51:54.163029"
-    },
-    {
-      "ticker": "BTCS",
-      "token": "ETH",
-      "title": "BTCS Reports Record Gross Profit of $3.5 Million and 86% Gross Margin for Third Quarter 2026",
-      "url": "https://www.globenewswire.com/news-release/2026/11/12/3401538/0/en/btcs-reports-record-gross-profit-of-3-5-million-and-86-gross-margin-for-third-quarter-2026.html",
-      "date": "2026-11-12",
-      "sourcePage": "https://www.globenewswire.com/search/tag/BTCS",
-      "discoveredAt": "2026-11-15T20:44:05.459625"
     },
     {
       "ticker": "BTCS",
@@ -3930,127 +3921,6 @@
       "indexUrl": "https://www.sec.gov/Archives/edgar/data/1682639/000110465926126428/",
       "accession": "0001104659-26-126428",
       "status": "reported"
-    },
-    {
-      "ticker": "NAKA",
-      "name": "Nakamoto Holdings",
-      "token": "BTC",
-      "type": "10-Q",
-      "items": "",
-      "date": "2026-11-12",
-      "quarter": "Q3 FY2026",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1946573/000162828026073455/naka-20260930.htm",
-      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1946573/000162828026073455/",
-      "accession": "0001628280-26-073455",
-      "status": "reported"
-    },
-    {
-      "ticker": "BTBT",
-      "name": "Bit Digital",
-      "token": "ETH",
-      "type": "10-Q",
-      "items": "",
-      "date": "2026-11-12",
-      "quarter": "Q3 FY2026",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1710350/000121390026118350/ea0310144-10q_bitdigital.htm",
-      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1710350/000121390026118350/",
-      "accession": "0001213900-26-118350",
-      "status": "reported"
-    },
-    {
-      "ticker": "BTBT",
-      "name": "Bit Digital",
-      "token": "ETH",
-      "type": "8-K",
-      "items": "2.02,7.01,9.01",
-      "date": "2026-11-12",
-      "quarter": "Q3 FY2026",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1710350/000121390026118267/ea0311882-8k_bitdigital.htm",
-      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1710350/000121390026118267/",
-      "accession": "0001213900-26-118267",
-      "status": "reported",
-      "pressReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1710350/000121390026118267/ea031188201ex99-1.htm"
-    },
-    {
-      "ticker": "ETHZ",
-      "name": "Ethzilla",
-      "token": "ETH",
-      "type": "8-K",
-      "items": "2.02,9.01",
-      "date": "2026-11-12",
-      "quarter": "Q3 FY2026",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1690080/000121390026118449/ea0311915-8k_forum.htm",
-      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1690080/000121390026118449/",
-      "accession": "0001213900-26-118449",
-      "status": "reported",
-      "pressReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1690080/000121390026118449/ea031191501ex99-1.htm"
-    },
-    {
-      "ticker": "HSDT",
-      "name": "Solana Company",
-      "token": "SOL",
-      "type": "10-Q",
-      "items": "",
-      "date": "2026-11-12",
-      "quarter": "Q3 FY2026",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1610853/000161085326000017/hsdt-20260930.htm",
-      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1610853/000161085326000017/",
-      "accession": "0001610853-26-000017",
-      "status": "reported"
-    },
-    {
-      "ticker": "HSDT",
-      "name": "Solana Company",
-      "token": "SOL",
-      "type": "8-K",
-      "items": "2.02,9.01",
-      "date": "2026-11-12",
-      "quarter": "Q3 FY2026",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1610853/000161085326000016/hsdt-20261111.htm",
-      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1610853/000161085326000016/",
-      "accession": "0001610853-26-000016",
-      "status": "reported",
-      "pressReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1610853/000161085326000016/q32026pressreleaseex991.htm"
-    },
-    {
-      "ticker": "DFDV",
-      "name": "DeFi Development",
-      "token": "SOL",
-      "type": "10-Q",
-      "items": "",
-      "date": "2026-11-12",
-      "quarter": "Q3 FY2026",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000168/dfdv-20260930.htm",
-      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000168/",
-      "accession": "0001805526-26-000168",
-      "status": "reported"
-    },
-    {
-      "ticker": "DFDV",
-      "name": "DeFi Development",
-      "token": "SOL",
-      "type": "8-K",
-      "items": "2.02,9.01",
-      "date": "2026-11-12",
-      "quarter": "Q3 FY2026",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000166/dfdv-20261112.htm",
-      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000166/",
-      "accession": "0001805526-26-000166",
-      "status": "reported"
-    },
-    {
-      "ticker": "HYPD",
-      "name": "Hyperion DeFi",
-      "token": "HYPE",
-      "type": "8-K",
-      "items": "2.02,7.01,9.01",
-      "date": "2026-11-12",
-      "quarter": "Q3 FY2026",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1682639/000110465926125794/tm2624461d2_8k.htm",
-      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1682639/000110465926125794/",
-      "accession": "0001104659-26-125794",
-      "status": "reported",
-      "pressReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1682639/000110465926125794/tm2624461d2_ex99-1.htm"
     }
   ]
 }
