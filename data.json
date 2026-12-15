@@ -1,7 +1,31 @@
 {
-  "lastUpdated": "2026-12-14T15:19:12.758132-05:00",
-  "lastUpdatedDisplay": "Dec 14, 2026 03:19 PM ET",
+  "lastUpdated": "2026-12-15T12:58:40.948737-05:00",
+  "lastUpdatedDisplay": "Dec 15, 2026 12:58 PM ET",
   "recentChanges": [
+    {
+      "ticker": "PURR",
+      "token": "HYPE",
+      "date": "2026-12-15",
+      "tokens": 3000000,
+      "change": 0,
+      "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
+    },
+    {
+      "ticker": "MTPLF",
+      "token": "BTC",
+      "date": "2026-12-15",
+      "tokens": 44000,
+      "change": 0,
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $123.00, mNAV: 0.60x. Source: https://treasury.strive.com/?tab=home"
+    },
+    {
+      "ticker": "ASST",
+      "token": "BTC",
+      "date": "2026-12-15",
+      "tokens": 44310,
+      "change": 0,
+      "summary": "ASST holds 44,310 Bitcoin in treasury. Share price: $8.18, mNAV: 0.54x. Source: https://treasury.strive.com/?tab=home"
+    },
     {
       "ticker": "PURR",
       "token": "HYPE",
@@ -54,30 +78,6 @@
       "ticker": "ASST",
       "token": "BTC",
       "date": "2026-12-14",
-      "tokens": 43542,
-      "change": 0,
-      "summary": "ASST holds 43,542 Bitcoin in treasury. Share price: $8.58, mNAV: 0.54x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "PURR",
-      "token": "HYPE",
-      "date": "2026-12-13",
-      "tokens": 3000000,
-      "change": 0,
-      "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
-    },
-    {
-      "ticker": "MTPLF",
-      "token": "BTC",
-      "date": "2026-12-13",
-      "tokens": 44000,
-      "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $126.00, mNAV: 0.57x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "ASST",
-      "token": "BTC",
-      "date": "2026-12-13",
       "tokens": 43542,
       "change": 0,
       "summary": "ASST holds 43,542 Bitcoin in treasury. Share price: $8.58, mNAV: 0.54x. Source: https://treasury.strive.com/?tab=home"
@@ -438,10 +438,10 @@
         ],
         "analytics": {
           "totalBtc": 853500.0,
-          "sharePrice": 59.984,
-          "mNAV": 0.7059991795991053,
+          "sharePrice": 57.11,
+          "mNAV": 0.6998433889949677,
           "btcYieldYtd": -6.740005641459599,
-          "marketCap": 26382642392.096
+          "marketCap": 25118576737.34
         },
         "alertSource": "sec_edgar"
       },
@@ -538,7 +538,7 @@
         "name": "Metaplanet",
         "notes": "Japan TSE - No SEC",
         "tokens": 44000,
-        "lastUpdate": "2026-12-14",
+        "lastUpdate": "2026-12-15",
         "change": 0,
         "cik": "",
         "irUrl": "https://metaplanet.jp/en/shareholders/disclosures",
@@ -551,8 +551,8 @@
         "status": "ok",
         "lastChecked": "2026-01-27T19:33:00.751072",
         "alertUrl": "https://treasury.strive.com/?tab=home",
-        "alertDate": "2026-12-14",
-        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $132.00, mNAV: 0.61x. Source: https://treasury.",
+        "alertDate": "2026-12-15",
+        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $123.00, mNAV: 0.60x. Source: https://treasury.",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -658,10 +658,10 @@
         ],
         "analytics": {
           "totalBtc": 44000.0,
-          "sharePrice": 132.0,
-          "mNAV": 0.6127406097317952,
+          "sharePrice": 123.0,
+          "mNAV": 0.5950482518583252,
           "btcYieldYtd": 18.469217970049918,
-          "marketCap": 1023844596.8291587
+          "marketCap": 954969785.3713273
         },
         "alertSource": "dashboard"
       },
@@ -669,8 +669,8 @@
         "ticker": "ASST",
         "name": "Strive",
         "tokens": 44310,
-        "lastUpdate": "2026-12-14",
-        "change": 768,
+        "lastUpdate": "2026-12-15",
+        "change": 0,
         "cik": "0001855631",
         "irUrl": "https://investors.strive.com/overview/default.aspx",
         "dashboardUrl": "https://treasury.strive.com/",
@@ -684,8 +684,8 @@
         "lastErrorTime": "2026-01-20T18:11:08.617945",
         "lastChecked": "2026-01-27T19:33:00.993937",
         "alertUrl": "https://treasury.strive.com/?tab=home",
-        "alertDate": "2026-12-14",
-        "alertNote": "ASST holds 44,310 Bitcoin in treasury. Share price: $8.57, mNAV: 0.54x. Source: https://treasury.str",
+        "alertDate": "2026-12-15",
+        "alertNote": "ASST holds 44,310 Bitcoin in treasury. Share price: $8.18, mNAV: 0.54x. Source: https://treasury.str",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -791,10 +791,10 @@
         ],
         "analytics": {
           "totalBtc": 44310.0,
-          "sharePrice": 8.5677,
-          "mNAV": 0.5448512003494685,
+          "sharePrice": 8.175,
+          "mNAV": 0.5412792181741399,
           "btcYieldYtd": 97.55224231040151,
-          "marketCap": 1104764895.2733
+          "marketCap": 1054128064.575
         },
         "alertSource": "dashboard"
       },
@@ -1891,7 +1891,8 @@
         "alertSource": "sec_edgar",
         "lastSecUpdate": "2026-11-17",
         "analytics": {
-          "totalSol": 2638966
+          "totalSol": 2638966,
+          "sharesOutstanding": 39742137
         }
       },
       {
@@ -2010,7 +2011,7 @@
         "name": "Hyperliquid Strategies",
         "notes": "fka Sonnet Bio",
         "tokens": 3000000,
-        "lastUpdate": "2026-12-14",
+        "lastUpdate": "2026-12-15",
         "change": 0,
         "cik": "0002078856",
         "irUrl": "https://www.sonnetbio.com/investors/news-events",
@@ -2042,7 +2043,7 @@
           }
         ],
         "alertUrl": "https://www.hypestrat.xyz/dashboard",
-        "alertDate": "2026-12-14",
+        "alertDate": "2026-12-15",
         "alertNote": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard",
         "alertSource": "dashboard",
         "lastSecUpdate": "2026-03-01"
