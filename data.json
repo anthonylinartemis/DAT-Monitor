@@ -1,7 +1,31 @@
 {
-  "lastUpdated": "2026-12-16T04:04:36.686177-05:00",
-  "lastUpdatedDisplay": "Dec 16, 2026 04:04 AM ET",
+  "lastUpdated": "2026-12-16T15:41:57.783514-05:00",
+  "lastUpdatedDisplay": "Dec 16, 2026 03:41 PM ET",
   "recentChanges": [
+    {
+      "ticker": "PURR",
+      "token": "HYPE",
+      "date": "2026-12-16",
+      "tokens": 3000000,
+      "change": 0,
+      "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
+    },
+    {
+      "ticker": "MTPLF",
+      "token": "BTC",
+      "date": "2026-12-16",
+      "tokens": 44000,
+      "change": 0,
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $124.00, mNAV: 0.61x. Source: https://treasury.strive.com/?tab=home"
+    },
+    {
+      "ticker": "ASST",
+      "token": "BTC",
+      "date": "2026-12-16",
+      "tokens": 44310,
+      "change": 0,
+      "summary": "ASST holds 44,310 Bitcoin in treasury. Share price: $8.10, mNAV: 0.55x. Source: https://treasury.strive.com/?tab=home"
+    },
     {
       "ticker": "PURR",
       "token": "HYPE",
@@ -57,30 +81,6 @@
       "tokens": 3000000,
       "change": 0,
       "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
-    },
-    {
-      "ticker": "MTPLF",
-      "token": "BTC",
-      "date": "2026-12-14",
-      "tokens": 44000,
-      "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $132.00, mNAV: 0.61x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "ASST",
-      "token": "BTC",
-      "date": "2026-12-14",
-      "tokens": 44310,
-      "change": 768,
-      "summary": "ASST holds 44,310 Bitcoin in treasury. Share price: $8.57, mNAV: 0.54x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "BMNR",
-      "token": "ETH",
-      "date": "2026-12-14",
-      "tokens": 109,
-      "change": 11,
-      "summary": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.109 Million Tokens, and Total Crypto and Total Cash &amp; Marketable Securi"
     }
   ],
   "tokenConfig": {
@@ -438,10 +438,10 @@
         ],
         "analytics": {
           "totalBtc": 853500.0,
-          "sharePrice": 56.76,
-          "mNAV": 0.7037488965054186,
+          "sharePrice": 53.67,
+          "mNAV": 0.6743466386815797,
           "btcYieldYtd": -6.740005641459599,
-          "marketCap": 24964636939.44
+          "marketCap": 23605568437.98
         },
         "alertSource": "sec_edgar"
       },
@@ -659,9 +659,9 @@
         "analytics": {
           "totalBtc": 44000.0,
           "sharePrice": 124.0,
-          "mNAV": 0.6054860682644355,
+          "mNAV": 0.6132140566597857,
           "btcYieldYtd": 18.469217970049918,
-          "marketCap": 960406225.0741775
+          "marketCap": 959813052.0887148
         },
         "alertSource": "dashboard"
       },
@@ -685,7 +685,7 @@
         "lastChecked": "2026-01-27T19:33:00.993937",
         "alertUrl": "https://treasury.strive.com/?tab=home",
         "alertDate": "2026-12-16",
-        "alertNote": "ASST holds 44,310 Bitcoin in treasury. Share price: $8.24, mNAV: 0.55x. Source: https://treasury.str",
+        "alertNote": "ASST holds 44,310 Bitcoin in treasury. Share price: $8.10, mNAV: 0.55x. Source: https://treasury.str",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -791,10 +791,10 @@
         ],
         "analytics": {
           "totalBtc": 44310.0,
-          "sharePrice": 8.24,
-          "mNAV": 0.5520106279252252,
+          "sharePrice": 8.095,
+          "mNAV": 0.5495577571527422,
           "btcYieldYtd": 97.55224231040151,
-          "marketCap": 1062509510.96
+          "marketCap": 1043812438.2550001
         },
         "alertSource": "dashboard"
       },
