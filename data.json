@@ -1,7 +1,31 @@
 {
-  "lastUpdated": "2026-12-15T12:58:40.948737-05:00",
-  "lastUpdatedDisplay": "Dec 15, 2026 12:58 PM ET",
+  "lastUpdated": "2026-12-16T04:04:36.686177-05:00",
+  "lastUpdatedDisplay": "Dec 16, 2026 04:04 AM ET",
   "recentChanges": [
+    {
+      "ticker": "PURR",
+      "token": "HYPE",
+      "date": "2026-12-16",
+      "tokens": 3000000,
+      "change": 0,
+      "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
+    },
+    {
+      "ticker": "MTPLF",
+      "token": "BTC",
+      "date": "2026-12-16",
+      "tokens": 44000,
+      "change": 0,
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $124.00, mNAV: 0.61x. Source: https://treasury.strive.com/?tab=home"
+    },
+    {
+      "ticker": "ASST",
+      "token": "BTC",
+      "date": "2026-12-16",
+      "tokens": 44310,
+      "change": 0,
+      "summary": "ASST holds 44,310 Bitcoin in treasury. Share price: $8.24, mNAV: 0.55x. Source: https://treasury.strive.com/?tab=home"
+    },
     {
       "ticker": "PURR",
       "token": "HYPE",
@@ -57,30 +81,6 @@
       "tokens": 109,
       "change": 11,
       "summary": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.109 Million Tokens, and Total Crypto and Total Cash &amp; Marketable Securi"
-    },
-    {
-      "ticker": "PURR",
-      "token": "HYPE",
-      "date": "2026-12-14",
-      "tokens": 3000000,
-      "change": 0,
-      "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
-    },
-    {
-      "ticker": "MTPLF",
-      "token": "BTC",
-      "date": "2026-12-14",
-      "tokens": 44000,
-      "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $129.99, mNAV: 0.59x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "ASST",
-      "token": "BTC",
-      "date": "2026-12-14",
-      "tokens": 43542,
-      "change": 0,
-      "summary": "ASST holds 43,542 Bitcoin in treasury. Share price: $8.58, mNAV: 0.54x. Source: https://treasury.strive.com/?tab=home"
     }
   ],
   "tokenConfig": {
@@ -438,10 +438,10 @@
         ],
         "analytics": {
           "totalBtc": 853500.0,
-          "sharePrice": 57.11,
-          "mNAV": 0.6998433889949677,
+          "sharePrice": 56.76,
+          "mNAV": 0.7037488965054186,
           "btcYieldYtd": -6.740005641459599,
-          "marketCap": 25118576737.34
+          "marketCap": 24964636939.44
         },
         "alertSource": "sec_edgar"
       },
@@ -538,7 +538,7 @@
         "name": "Metaplanet",
         "notes": "Japan TSE - No SEC",
         "tokens": 44000,
-        "lastUpdate": "2026-12-15",
+        "lastUpdate": "2026-12-16",
         "change": 0,
         "cik": "",
         "irUrl": "https://metaplanet.jp/en/shareholders/disclosures",
@@ -551,8 +551,8 @@
         "status": "ok",
         "lastChecked": "2026-01-27T19:33:00.751072",
         "alertUrl": "https://treasury.strive.com/?tab=home",
-        "alertDate": "2026-12-15",
-        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $123.00, mNAV: 0.60x. Source: https://treasury.",
+        "alertDate": "2026-12-16",
+        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $124.00, mNAV: 0.61x. Source: https://treasury.",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -658,10 +658,10 @@
         ],
         "analytics": {
           "totalBtc": 44000.0,
-          "sharePrice": 123.0,
-          "mNAV": 0.5950482518583252,
+          "sharePrice": 124.0,
+          "mNAV": 0.6054860682644355,
           "btcYieldYtd": 18.469217970049918,
-          "marketCap": 954969785.3713273
+          "marketCap": 960406225.0741775
         },
         "alertSource": "dashboard"
       },
@@ -669,7 +669,7 @@
         "ticker": "ASST",
         "name": "Strive",
         "tokens": 44310,
-        "lastUpdate": "2026-12-15",
+        "lastUpdate": "2026-12-16",
         "change": 0,
         "cik": "0001855631",
         "irUrl": "https://investors.strive.com/overview/default.aspx",
@@ -684,8 +684,8 @@
         "lastErrorTime": "2026-01-20T18:11:08.617945",
         "lastChecked": "2026-01-27T19:33:00.993937",
         "alertUrl": "https://treasury.strive.com/?tab=home",
-        "alertDate": "2026-12-15",
-        "alertNote": "ASST holds 44,310 Bitcoin in treasury. Share price: $8.18, mNAV: 0.54x. Source: https://treasury.str",
+        "alertDate": "2026-12-16",
+        "alertNote": "ASST holds 44,310 Bitcoin in treasury. Share price: $8.24, mNAV: 0.55x. Source: https://treasury.str",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -791,10 +791,10 @@
         ],
         "analytics": {
           "totalBtc": 44310.0,
-          "sharePrice": 8.175,
-          "mNAV": 0.5412792181741399,
+          "sharePrice": 8.24,
+          "mNAV": 0.5520106279252252,
           "btcYieldYtd": 97.55224231040151,
-          "marketCap": 1054128064.575
+          "marketCap": 1062509510.96
         },
         "alertSource": "dashboard"
       },
@@ -1479,12 +1479,20 @@
         },
         "status": "ok",
         "lastChecked": "2026-01-27T19:33:04.367768",
-        "alertUrl": "https://www.sec.gov/Archives/edgar/data/1690080/000121390026125198/ea0313947-8k_forum.htm",
-        "alertDate": "2026-12-01",
-        "alertNote": "8-K: Item 1.02; Item 7.01 - Regulation FD Disclosure; Item 9.01 - Financial Statements and Exhibits",
+        "alertUrl": "https://www.sec.gov/Archives/edgar/data/1690080/000121390026129686/ea0315500-8ka1_forum.htm",
+        "alertDate": "2026-12-16",
+        "alertNote": "8-K/A: Item 1.01 - Entry into Material Agreement; Item 1.02; Item 9.01 - Financial Statements and Ex",
         "alertSource": "sec_edgar",
-        "lastSecUpdate": "2026-12-01",
+        "lastSecUpdate": "2026-12-16",
         "filings": [
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1690080/000121390026129686/ea0315500-8ka1_forum.htm",
+            "date": "2026-12-16",
+            "note": "8-K/A: Item 1.01 - Entry into Material Agreement; Item 1.02; Item 9.01 - Financial Statements and Ex",
+            "type": "sec_filing",
+            "items": "1.01,1.02,9.01",
+            "form": "8-K/A"
+          },
           {
             "url": "https://www.sec.gov/Archives/edgar/data/1690080/000121390026125198/ea0313947-8k_forum.htm",
             "date": "2026-12-01",
@@ -1636,14 +1644,6 @@
             "type": "sec_filing",
             "items": "1.01,2.01,5.02,7.01,9.01",
             "form": "8-K"
-          },
-          {
-            "url": "https://www.sec.gov/Archives/edgar/data/1690080/000121390026015614/ea0276184-8k_ethzilla.htm",
-            "date": "2026-03-01",
-            "note": "8-K: Item 5.03; Item 7.01 - Regulation FD Disclosure; Item 9.01 - Financial Statements and Exhibits",
-            "type": "sec_filing",
-            "items": "5.03,7.01,9.01",
-            "form": "8-K"
           }
         ]
       }
@@ -1732,8 +1732,8 @@
         "cik": "0001805526",
         "irUrl": "https://defidevcorp.com/investor",
         "dashboardUrl": "https://defidevcorp.com/?tab=history-purchases",
-        "alertUrl": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000177/dfdv-20261116.htm",
-        "alertDate": "2026-11-17",
+        "alertUrl": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000214/dfdv-20261215.htm",
+        "alertDate": "2026-12-16",
         "alertNote": "8-K: Item 8.01 - Other Events; Item 9.01 - Financial Statements and Exhibits",
         "scrape_config": {
           "method": "playwright_js",
@@ -1743,6 +1743,14 @@
         "status": "ok",
         "lastChecked": "2026-01-27T19:33:04.932552",
         "filings": [
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000214/dfdv-20261215.htm",
+            "date": "2026-12-16",
+            "note": "8-K: Item 8.01 - Other Events; Item 9.01 - Financial Statements and Exhibits",
+            "type": "sec_filing",
+            "items": "8.01,9.01",
+            "form": "8-K"
+          },
           {
             "url": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000177/dfdv-20261116.htm",
             "date": "2026-11-17",
@@ -1889,10 +1897,9 @@
           }
         ],
         "alertSource": "sec_edgar",
-        "lastSecUpdate": "2026-11-17",
+        "lastSecUpdate": "2026-12-16",
         "analytics": {
-          "totalSol": 2638966,
-          "sharesOutstanding": 39742137
+          "totalSol": 2638966
         }
       },
       {
@@ -2011,7 +2018,7 @@
         "name": "Hyperliquid Strategies",
         "notes": "fka Sonnet Bio",
         "tokens": 3000000,
-        "lastUpdate": "2026-12-15",
+        "lastUpdate": "2026-12-16",
         "change": 0,
         "cik": "0002078856",
         "irUrl": "https://www.sonnetbio.com/investors/news-events",
@@ -2043,7 +2050,7 @@
           }
         ],
         "alertUrl": "https://www.hypestrat.xyz/dashboard",
-        "alertDate": "2026-12-15",
+        "alertDate": "2026-12-16",
         "alertNote": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard",
         "alertSource": "dashboard",
         "lastSecUpdate": "2026-03-01"
@@ -3853,56 +3860,30 @@
   ],
   "earnings": [
     {
-      "ticker": "XXI",
-      "name": "Twenty One Capital",
-      "token": "BTC",
-      "type": "10-Q",
-      "items": "",
-      "date": "2026-11-13",
-      "quarter": "Q3 FY2026",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/2070457/000162828026073570/xxi-20260930.htm",
-      "indexUrl": "https://www.sec.gov/Archives/edgar/data/2070457/000162828026073570/",
-      "accession": "0001628280-26-073570",
-      "status": "reported"
-    },
-    {
-      "ticker": "NAKA",
-      "name": "Nakamoto Holdings",
-      "token": "BTC",
+      "ticker": "BNC",
+      "name": "CEA Industries",
+      "token": "BNB",
       "type": "8-K",
-      "items": "2.02,9.01",
-      "date": "2026-11-13",
-      "quarter": "Q3 FY2026",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1946573/000149315226051510/form8-k.htm",
-      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1946573/000149315226051510/",
-      "accession": "0001493152-26-051510",
+      "items": "2.02",
+      "date": "2026-12-15",
+      "quarter": "Q4 FY2026",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/bnc-20261215.htm",
+      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/",
+      "accession": "0001482541-26-000098",
       "status": "reported",
-      "pressReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1946573/000149315226051510/ex99-1.htm"
+      "pressReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/exhibit991-earningsrelea.htm"
     },
     {
-      "ticker": "ETHZ",
-      "name": "Ethzilla",
-      "token": "ETH",
+      "ticker": "BNC",
+      "name": "CEA Industries",
+      "token": "BNB",
       "type": "10-Q",
       "items": "",
-      "date": "2026-11-13",
-      "quarter": "Q3 FY2026",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1690080/000121390026119911/ea0311819-10q_forum.htm",
-      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1690080/000121390026119911/",
-      "accession": "0001213900-26-119911",
-      "status": "reported"
-    },
-    {
-      "ticker": "HYPD",
-      "name": "Hyperion DeFi",
-      "token": "HYPE",
-      "type": "10-Q",
-      "items": "",
-      "date": "2026-11-13",
-      "quarter": "Q3 FY2026",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1682639/000110465926126428/hypd-20260930x10q.htm",
-      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1682639/000110465926126428/",
-      "accession": "0001104659-26-126428",
+      "date": "2026-12-15",
+      "quarter": "Q4 FY2026",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000094/bncww-20261031.htm",
+      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000094/",
+      "accession": "0001482541-26-000094",
       "status": "reported"
     }
   ]
