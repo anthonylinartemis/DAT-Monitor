@@ -1,7 +1,31 @@
 {
-  "lastUpdated": "2026-12-16T23:20:41.030716-05:00",
-  "lastUpdatedDisplay": "Dec 16, 2026 11:20 PM ET",
+  "lastUpdated": "2026-12-17T09:49:08.953615-05:00",
+  "lastUpdatedDisplay": "Dec 17, 2026 09:49 AM ET",
   "recentChanges": [
+    {
+      "ticker": "PURR",
+      "token": "HYPE",
+      "date": "2026-12-17",
+      "tokens": 3000000,
+      "change": 0,
+      "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
+    },
+    {
+      "ticker": "MTPLF",
+      "token": "BTC",
+      "date": "2026-12-17",
+      "tokens": 44000,
+      "change": 0,
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $130.00, mNAV: 0.62x. Source: https://treasury.strive.com/?tab=home"
+    },
+    {
+      "ticker": "ASST",
+      "token": "BTC",
+      "date": "2026-12-17",
+      "tokens": 44310,
+      "change": 0,
+      "summary": "ASST holds 44,310 Bitcoin in treasury. Share price: $8.15, mNAV: 0.53x. Source: https://treasury.strive.com/?tab=home"
+    },
     {
       "ticker": "PURR",
       "token": "HYPE",
@@ -57,30 +81,6 @@
       "tokens": 44310,
       "change": 0,
       "summary": "ASST holds 44,310 Bitcoin in treasury. Share price: $8.24, mNAV: 0.55x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "PURR",
-      "token": "HYPE",
-      "date": "2026-12-15",
-      "tokens": 3000000,
-      "change": 0,
-      "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
-    },
-    {
-      "ticker": "MTPLF",
-      "token": "BTC",
-      "date": "2026-12-15",
-      "tokens": 44000,
-      "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $123.00, mNAV: 0.60x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "ASST",
-      "token": "BTC",
-      "date": "2026-12-15",
-      "tokens": 44310,
-      "change": 0,
-      "summary": "ASST holds 44,310 Bitcoin in treasury. Share price: $8.18, mNAV: 0.54x. Source: https://treasury.strive.com/?tab=home"
     }
   ],
   "tokenConfig": {
@@ -438,10 +438,10 @@
         ],
         "analytics": {
           "totalBtc": 853500.0,
-          "sharePrice": 53.67,
-          "mNAV": 0.6743466386815797,
+          "sharePrice": 53.63,
+          "mNAV": 0.6508577767566321,
           "btcYieldYtd": -6.740005641459599,
-          "marketCap": 23605568437.98
+          "marketCap": 23587975318.22
         },
         "alertSource": "sec_edgar"
       },
@@ -538,7 +538,7 @@
         "name": "Metaplanet",
         "notes": "Japan TSE - No SEC",
         "tokens": 44000,
-        "lastUpdate": "2026-12-16",
+        "lastUpdate": "2026-12-17",
         "change": 0,
         "cik": "",
         "irUrl": "https://metaplanet.jp/en/shareholders/disclosures",
@@ -551,8 +551,8 @@
         "status": "ok",
         "lastChecked": "2026-01-27T19:33:00.751072",
         "alertUrl": "https://treasury.strive.com/?tab=home",
-        "alertDate": "2026-12-16",
-        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $124.00, mNAV: 0.61x. Source: https://treasury.",
+        "alertDate": "2026-12-17",
+        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $130.00, mNAV: 0.62x. Source: https://treasury.",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -658,10 +658,10 @@
         ],
         "analytics": {
           "totalBtc": 44000.0,
-          "sharePrice": 124.0,
-          "mNAV": 0.6132140566597857,
+          "sharePrice": 130.0,
+          "mNAV": 0.6239792013087023,
           "btcYieldYtd": 18.469217970049918,
-          "marketCap": 959813052.0887148
+          "marketCap": 1011155536.3487579
         },
         "alertSource": "dashboard"
       },
@@ -669,7 +669,7 @@
         "ticker": "ASST",
         "name": "Strive",
         "tokens": 44310,
-        "lastUpdate": "2026-12-16",
+        "lastUpdate": "2026-12-17",
         "change": 0,
         "cik": "0001855631",
         "irUrl": "https://investors.strive.com/overview/default.aspx",
@@ -684,8 +684,8 @@
         "lastErrorTime": "2026-01-20T18:11:08.617945",
         "lastChecked": "2026-01-27T19:33:00.993937",
         "alertUrl": "https://treasury.strive.com/?tab=home",
-        "alertDate": "2026-12-16",
-        "alertNote": "ASST holds 44,310 Bitcoin in treasury. Share price: $8.10, mNAV: 0.55x. Source: https://treasury.str",
+        "alertDate": "2026-12-17",
+        "alertNote": "ASST holds 44,310 Bitcoin in treasury. Share price: $8.15, mNAV: 0.53x. Source: https://treasury.str",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -791,10 +791,10 @@
         ],
         "analytics": {
           "totalBtc": 44310.0,
-          "sharePrice": 8.095,
-          "mNAV": 0.5495577571527422,
+          "sharePrice": 8.15,
+          "mNAV": 0.5344176558044298,
           "btcYieldYtd": 97.55224231040151,
-          "marketCap": 1043812438.2550001
+          "marketCap": 1050904431.35
         },
         "alertSource": "dashboard"
       },
@@ -1303,11 +1303,19 @@
         },
         "status": "ok",
         "lastChecked": "2026-01-27T19:33:03.695870",
-        "alertUrl": "https://www.sec.gov/Archives/edgar/data/1591890/000149315226056236/form8-k.htm",
-        "alertDate": "2026-12-11",
-        "alertNote": "8-K: Item 7.01 - Regulation FD Disclosure; Item 9.01 - Financial Statements and Exhibits",
-        "lastSecUpdate": "2026-12-11",
+        "alertUrl": "https://www.sec.gov/Archives/edgar/data/1591890/000149315226057154/form8-k.htm",
+        "alertDate": "2026-12-17",
+        "alertNote": "8-K: Item 1.01 - Entry into Material Agreement; Item 7.01 - Regulation FD Disclosure; Item 9.01 - Fi",
+        "lastSecUpdate": "2026-12-17",
         "filings": [
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1591890/000149315226057154/form8-k.htm",
+            "date": "2026-12-17",
+            "note": "8-K: Item 1.01 - Entry into Material Agreement; Item 7.01 - Regulation FD Disclosure; Item 9.01 - Fi",
+            "type": "sec_filing",
+            "items": "1.01,7.01,9.01",
+            "form": "8-K"
+          },
           {
             "url": "https://www.sec.gov/Archives/edgar/data/1591890/000149315226056236/form8-k.htm",
             "date": "2026-12-11",
@@ -1899,8 +1907,7 @@
         "alertSource": "sec_edgar",
         "lastSecUpdate": "2026-12-16",
         "analytics": {
-          "totalSol": 2638966,
-          "sharesOutstanding": 39742137
+          "totalSol": 2638966
         }
       },
       {
