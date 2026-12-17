@@ -1,7 +1,15 @@
 {
-  "lastUpdated": "2026-12-16T15:41:57.783514-05:00",
-  "lastUpdatedDisplay": "Dec 16, 2026 03:41 PM ET",
+  "lastUpdated": "2026-12-16T23:20:41.030716-05:00",
+  "lastUpdatedDisplay": "Dec 16, 2026 11:20 PM ET",
   "recentChanges": [
+    {
+      "ticker": "PURR",
+      "token": "HYPE",
+      "date": "2026-12-17",
+      "tokens": 3000000,
+      "change": 0,
+      "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
+    },
     {
       "ticker": "PURR",
       "token": "HYPE",
@@ -73,14 +81,6 @@
       "tokens": 44310,
       "change": 0,
       "summary": "ASST holds 44,310 Bitcoin in treasury. Share price: $8.18, mNAV: 0.54x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "PURR",
-      "token": "HYPE",
-      "date": "2026-12-14",
-      "tokens": 3000000,
-      "change": 0,
-      "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
     }
   ],
   "tokenConfig": {
@@ -1899,7 +1899,8 @@
         "alertSource": "sec_edgar",
         "lastSecUpdate": "2026-12-16",
         "analytics": {
-          "totalSol": 2638966
+          "totalSol": 2638966,
+          "sharesOutstanding": 39742137
         }
       },
       {
@@ -2018,7 +2019,7 @@
         "name": "Hyperliquid Strategies",
         "notes": "fka Sonnet Bio",
         "tokens": 3000000,
-        "lastUpdate": "2026-12-16",
+        "lastUpdate": "2026-12-17",
         "change": 0,
         "cik": "0002078856",
         "irUrl": "https://www.sonnetbio.com/investors/news-events",
@@ -2050,7 +2051,7 @@
           }
         ],
         "alertUrl": "https://www.hypestrat.xyz/dashboard",
-        "alertDate": "2026-12-16",
+        "alertDate": "2026-12-17",
         "alertNote": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard",
         "alertSource": "dashboard",
         "lastSecUpdate": "2026-03-01"
@@ -2380,15 +2381,6 @@
       "date": "2026-11-20",
       "sourcePage": "https://xxi.money/",
       "discoveredAt": "2026-11-21T01:01:45.486239"
-    },
-    {
-      "ticker": "XXI",
-      "token": "BTC",
-      "title": "Twenty One Capital Buys $10 Million of Bitcoin, Increasing Holdings to ~43,668 BTC",
-      "url": "https://investors.xxi.money/news/news-details/2026/Twenty-One-Capital-Buys-10-Million-of-Bitcoin-Increasing-Holdings-to-43668-BTC/default.aspx",
-      "date": "2026-11-16",
-      "sourcePage": "https://xxi.money/",
-      "discoveredAt": "2026-11-17T02:44:12.149696"
     },
     {
       "ticker": "BTCS",
