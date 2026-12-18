@@ -1,7 +1,31 @@
 {
-  "lastUpdated": "2026-12-18T12:16:39.364658-05:00",
-  "lastUpdatedDisplay": "Dec 18, 2026 12:16 PM ET",
+  "lastUpdated": "2026-12-18T18:17:52.541469-05:00",
+  "lastUpdatedDisplay": "Dec 18, 2026 06:17 PM ET",
   "recentChanges": [
+    {
+      "ticker": "PURR",
+      "token": "HYPE",
+      "date": "2026-12-18",
+      "tokens": 3000000,
+      "change": 0,
+      "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
+    },
+    {
+      "ticker": "MTPLF",
+      "token": "BTC",
+      "date": "2026-12-18",
+      "tokens": 44000,
+      "change": 0,
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $136.00, mNAV: 0.65x. Source: https://treasury.strive.com/?tab=home"
+    },
+    {
+      "ticker": "ASST",
+      "token": "BTC",
+      "date": "2026-12-18",
+      "tokens": 44310,
+      "change": 0,
+      "summary": "ASST holds 44,310 Bitcoin in treasury. Share price: $9.40, mNAV: 0.61x. Source: https://treasury.strive.com/?tab=home"
+    },
     {
       "ticker": "PURR",
       "token": "HYPE",
@@ -54,30 +78,6 @@
       "ticker": "PURR",
       "token": "HYPE",
       "date": "2026-12-18",
-      "tokens": 3000000,
-      "change": 0,
-      "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
-    },
-    {
-      "ticker": "MTPLF",
-      "token": "BTC",
-      "date": "2026-12-18",
-      "tokens": 44000,
-      "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $138.00, mNAV: 0.67x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "ASST",
-      "token": "BTC",
-      "date": "2026-12-18",
-      "tokens": 44310,
-      "change": 0,
-      "summary": "ASST holds 44,310 Bitcoin in treasury. Share price: $9.18, mNAV: 0.61x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "PURR",
-      "token": "HYPE",
-      "date": "2026-12-17",
       "tokens": 3000000,
       "change": 0,
       "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
@@ -438,10 +438,10 @@
         ],
         "analytics": {
           "totalBtc": 853500.0,
-          "sharePrice": 57.8598,
-          "mNAV": 0.6976311871802092,
+          "sharePrice": 59.15,
+          "mNAV": 0.7118185982448927,
           "btcYieldYtd": -6.740005641459599,
-          "marketCap": 25448359767.2412
+          "marketCap": 26015825845.1
         },
         "alertSource": "sec_edgar"
       },
@@ -659,9 +659,9 @@
         "analytics": {
           "totalBtc": 44000.0,
           "sharePrice": 136.0,
-          "mNAV": 0.6502095051973529,
+          "mNAV": 0.6458620341110061,
           "btcYieldYtd": 18.469217970049918,
-          "marketCap": 1056260136.9552253
+          "marketCap": 1055483201.3794819
         },
         "alertSource": "dashboard"
       },
@@ -685,7 +685,7 @@
         "lastChecked": "2026-01-27T19:33:00.993937",
         "alertUrl": "https://treasury.strive.com/?tab=home",
         "alertDate": "2026-12-18",
-        "alertNote": "ASST holds 44,310 Bitcoin in treasury. Share price: $9.23, mNAV: 0.60x. Source: https://treasury.str",
+        "alertNote": "ASST holds 44,310 Bitcoin in treasury. Share price: $9.40, mNAV: 0.61x. Source: https://treasury.str",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -791,10 +791,10 @@
         ],
         "analytics": {
           "totalBtc": 44310.0,
-          "sharePrice": 9.2273,
-          "mNAV": 0.6035706373892725,
+          "sharePrice": 9.4,
+          "mNAV": 0.6112055978364676,
           "btcYieldYtd": 97.55224231040151,
-          "marketCap": 1189817234.2817
+          "marketCap": 1212086092.6000001
         },
         "alertSource": "dashboard"
       },
@@ -1303,11 +1303,19 @@
         },
         "status": "ok",
         "lastChecked": "2026-01-27T19:33:03.695870",
-        "alertUrl": "https://www.sec.gov/Archives/edgar/data/1591890/000149315226057154/form8-k.htm",
-        "alertDate": "2026-12-17",
-        "alertNote": "8-K: Item 1.01 - Entry into Material Agreement; Item 7.01 - Regulation FD Disclosure; Item 9.01 - Fi",
-        "lastSecUpdate": "2026-12-17",
+        "alertUrl": "https://www.sec.gov/Archives/edgar/data/1591890/000149315226057489/form8-k.htm",
+        "alertDate": "2026-12-18",
+        "alertNote": "8-K: Item 1.01 - Entry into Material Agreement; Item 2.03; Item 7.01 - Regulation FD Disclosure; Ite",
+        "lastSecUpdate": "2026-12-18",
         "filings": [
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1591890/000149315226057489/form8-k.htm",
+            "date": "2026-12-18",
+            "note": "8-K: Item 1.01 - Entry into Material Agreement; Item 2.03; Item 7.01 - Regulation FD Disclosure; Ite",
+            "type": "sec_filing",
+            "items": "1.01,2.03,7.01,8.01,9.01",
+            "form": "8-K"
+          },
           {
             "url": "https://www.sec.gov/Archives/edgar/data/1591890/000149315226057154/form8-k.htm",
             "date": "2026-12-17",
@@ -1458,14 +1466,6 @@
             "note": "8-K: Item 7.01 - Regulation FD Disclosure; Item 9.01 - Financial Statements and Exhibits",
             "type": "sec_filing",
             "items": "7.01,9.01",
-            "form": "8-K"
-          },
-          {
-            "url": "https://www.sec.gov/Archives/edgar/data/1591890/000149315226006729/form8-k.htm",
-            "date": "2026-02-20",
-            "note": "8-K: Item 3.03; Item 5.03; Item 9.01 - Financial Statements and Exhibits",
-            "type": "sec_filing",
-            "items": "3.03,5.03,9.01",
             "form": "8-K"
           }
         ],
@@ -3867,6 +3867,19 @@
     }
   ],
   "earnings": [
+    {
+      "ticker": "FWDI",
+      "name": "Forward Industries",
+      "token": "SOL",
+      "type": "10-K",
+      "items": "",
+      "date": "2026-12-18",
+      "quarter": "FY2026",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009669/forward_i10k-093026.htm",
+      "indexUrl": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009669/",
+      "accession": "0001683168-26-009669",
+      "status": "reported"
+    },
     {
       "ticker": "FWDI",
       "name": "Forward Industries",
