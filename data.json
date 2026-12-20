@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-20T11:41:12.482485-05:00",
-  "lastUpdatedDisplay": "Dec 20, 2026 11:41 AM ET",
+  "lastUpdated": "2026-12-20T18:00:34.578229-05:00",
+  "lastUpdatedDisplay": "Dec 20, 2026 06:00 PM ET",
   "recentChanges": [
     {
       "ticker": "PURR",
@@ -16,7 +16,7 @@
       "date": "2026-12-20",
       "tokens": 44000,
       "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $136.00, mNAV: 0.63x. Source: https://treasury.strive.com/?tab=home"
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $136.00, mNAV: 0.64x. Source: https://treasury.strive.com/?tab=home"
     },
     {
       "ticker": "ASST",
@@ -72,12 +72,12 @@
       "date": "2026-12-20",
       "tokens": 44310,
       "change": 0,
-      "summary": "ASST holds 44,310 Bitcoin in treasury. Share price: $9.40, mNAV: 0.59x. Source: https://treasury.strive.com/?tab=home"
+      "summary": "ASST holds 44,310 Bitcoin in treasury. Share price: $9.40, mNAV: 0.60x. Source: https://treasury.strive.com/?tab=home"
     },
     {
       "ticker": "PURR",
       "token": "HYPE",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "tokens": 3000000,
       "change": 0,
       "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
@@ -439,7 +439,7 @@
         "analytics": {
           "totalBtc": 853500.0,
           "sharePrice": 59.15,
-          "mNAV": 0.6998395428782135,
+          "mNAV": 0.7036124386502787,
           "btcYieldYtd": -6.740005641459599,
           "marketCap": 26015825845.1
         },
@@ -552,7 +552,7 @@
         "lastChecked": "2026-01-27T19:33:00.751072",
         "alertUrl": "https://treasury.strive.com/?tab=home",
         "alertDate": "2026-12-20",
-        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $136.00, mNAV: 0.63x. Source: https://treasury.",
+        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $136.00, mNAV: 0.64x. Source: https://treasury.",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -659,9 +659,9 @@
         "analytics": {
           "totalBtc": 44000.0,
           "sharePrice": 136.0,
-          "mNAV": 0.6347597549813676,
+          "mNAV": 0.6388469384633172,
           "btcYieldYtd": 18.469217970049918,
-          "marketCap": 1055095587.3669679
+          "marketCap": 1056195250.0280205
         },
         "alertSource": "dashboard"
       },
@@ -792,7 +792,7 @@
         "analytics": {
           "totalBtc": 44310.0,
           "sharePrice": 9.4,
-          "mNAV": 0.6009197388901573,
+          "mNAV": 0.604159349405569,
           "btcYieldYtd": 97.55224231040151,
           "marketCap": 1212086092.6000001
         },
