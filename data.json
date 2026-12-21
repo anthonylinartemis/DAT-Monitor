@@ -1,7 +1,31 @@
 {
-  "lastUpdated": "2026-12-20T22:40:27.154099-05:00",
-  "lastUpdatedDisplay": "Dec 20, 2026 10:40 PM ET",
+  "lastUpdated": "2026-12-21T06:27:29.781516-05:00",
+  "lastUpdatedDisplay": "Dec 21, 2026 06:27 AM ET",
   "recentChanges": [
+    {
+      "ticker": "PURR",
+      "token": "HYPE",
+      "date": "2026-12-21",
+      "tokens": 3000000,
+      "change": 0,
+      "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
+    },
+    {
+      "ticker": "MTPLF",
+      "token": "BTC",
+      "date": "2026-12-21",
+      "tokens": 44000,
+      "change": 0,
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $145.00, mNAV: 0.70x. Source: https://treasury.strive.com/?tab=home"
+    },
+    {
+      "ticker": "ASST",
+      "token": "BTC",
+      "date": "2026-12-21",
+      "tokens": 44310,
+      "change": 0,
+      "summary": "ASST holds 44,310 Bitcoin in treasury. Share price: $9.40, mNAV: 0.62x. Source: https://treasury.strive.com/?tab=home"
+    },
     {
       "ticker": "PURR",
       "token": "HYPE",
@@ -41,30 +65,6 @@
       "tokens": 44000,
       "change": 0,
       "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $136.00, mNAV: 0.64x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "ASST",
-      "token": "BTC",
-      "date": "2026-12-20",
-      "tokens": 44310,
-      "change": 0,
-      "summary": "ASST holds 44,310 Bitcoin in treasury. Share price: $9.40, mNAV: 0.60x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "PURR",
-      "token": "HYPE",
-      "date": "2026-12-20",
-      "tokens": 3000000,
-      "change": 0,
-      "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
-    },
-    {
-      "ticker": "MTPLF",
-      "token": "BTC",
-      "date": "2026-12-20",
-      "tokens": 44000,
-      "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $136.00, mNAV: 0.63x. Source: https://treasury.strive.com/?tab=home"
     },
     {
       "ticker": "ASST",
@@ -439,7 +439,7 @@
         "analytics": {
           "totalBtc": 853500.0,
           "sharePrice": 59.15,
-          "mNAV": 0.7009490451258817,
+          "mNAV": 0.7205165991424768,
           "btcYieldYtd": -6.740005641459599,
           "marketCap": 26015825845.1
         },
@@ -552,7 +552,7 @@
         "lastChecked": "2026-01-27T19:33:00.751072",
         "alertUrl": "https://treasury.strive.com/?tab=home",
         "alertDate": "2026-12-21",
-        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $145.92, mNAV: 0.68x. Source: https://treasury.",
+        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $145.00, mNAV: 0.70x. Source: https://treasury.",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -658,10 +658,10 @@
         ],
         "analytics": {
           "totalBtc": 44000.0,
-          "sharePrice": 145.92466423710692,
-          "mNAV": 0.6825135879284392,
+          "sharePrice": 145.0,
+          "mNAV": 0.6982779108465328,
           "btcYieldYtd": 18.469217970049918,
-          "marketCap": 1132676145.2615979
+          "marketCap": 1127366729.7542844
         },
         "alertSource": "dashboard"
       },
@@ -685,7 +685,7 @@
         "lastChecked": "2026-01-27T19:33:00.993937",
         "alertUrl": "https://treasury.strive.com/?tab=home",
         "alertDate": "2026-12-21",
-        "alertNote": "ASST holds 44,310 Bitcoin in treasury. Share price: $9.40, mNAV: 0.60x. Source: https://treasury.str",
+        "alertNote": "ASST holds 44,310 Bitcoin in treasury. Share price: $9.40, mNAV: 0.62x. Source: https://treasury.str",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -792,7 +792,7 @@
         "analytics": {
           "totalBtc": 44310.0,
           "sharePrice": 9.4,
-          "mNAV": 0.6018724169829452,
+          "mNAV": 0.6186741675699617,
           "btcYieldYtd": 97.55224231040151,
           "marketCap": 1212086092.6000001
         },
