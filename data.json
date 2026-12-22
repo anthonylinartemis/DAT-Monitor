@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-22T10:30:06.244171-05:00",
-  "lastUpdatedDisplay": "Dec 22, 2026 10:30 AM ET",
+  "lastUpdated": "2026-12-22T16:13:52.910122-05:00",
+  "lastUpdatedDisplay": "Dec 22, 2026 04:13 PM ET",
   "recentChanges": [
     {
       "ticker": "PURR",
@@ -16,7 +16,7 @@
       "date": "2026-12-22",
       "tokens": 44000,
       "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $146.00, mNAV: 0.70x. Source: https://treasury.strive.com/?tab=home"
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $146.00, mNAV: 0.68x. Source: https://treasury.strive.com/?tab=home"
     },
     {
       "ticker": "ASST",
@@ -24,7 +24,7 @@
       "date": "2026-12-22",
       "tokens": 44350,
       "change": 0,
-      "summary": "ASST holds 44,350 Bitcoin in treasury. Share price: $9.62, mNAV: 0.63x. Source: https://treasury.strive.com/?tab=home"
+      "summary": "ASST holds 44,350 Bitcoin in treasury. Share price: $10.47, mNAV: 0.67x. Source: https://treasury.strive.com/?tab=home"
     },
     {
       "ticker": "BMNR",
@@ -56,7 +56,7 @@
       "date": "2026-12-22",
       "tokens": 44000,
       "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $149.00, mNAV: 0.71x. Source: https://treasury.strive.com/?tab=home"
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $146.00, mNAV: 0.70x. Source: https://treasury.strive.com/?tab=home"
     },
     {
       "ticker": "ASST",
@@ -64,7 +64,7 @@
       "date": "2026-12-22",
       "tokens": 44350,
       "change": 0,
-      "summary": "ASST holds 44,350 Bitcoin in treasury. Share price: $9.40, mNAV: 0.61x. Source: https://treasury.strive.com/?tab=home"
+      "summary": "ASST holds 44,350 Bitcoin in treasury. Share price: $9.62, mNAV: 0.63x. Source: https://treasury.strive.com/?tab=home"
     },
     {
       "ticker": "BMNR",
@@ -438,10 +438,10 @@
         ],
         "analytics": {
           "totalBtc": 855000.0,
-          "sharePrice": 58.95,
-          "mNAV": 0.7282524492032149,
+          "sharePrice": 59.15,
+          "mNAV": 0.7154943178050348,
           "btcYieldYtd": -8.702720722106829,
-          "marketCap": 26572555838.7
+          "marketCap": 26662708699.899998
         },
         "alertSource": "sec_edgar"
       },
@@ -552,7 +552,7 @@
         "lastChecked": "2026-01-27T19:33:00.751072",
         "alertUrl": "https://treasury.strive.com/?tab=home",
         "alertDate": "2026-12-22",
-        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $146.00, mNAV: 0.70x. Source: https://treasury.",
+        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $146.00, mNAV: 0.68x. Source: https://treasury.",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -659,9 +659,9 @@
         "analytics": {
           "totalBtc": 44000.0,
           "sharePrice": 146.0,
-          "mNAV": 0.6977225726969498,
+          "mNAV": 0.6827090451303723,
           "btcYieldYtd": 18.469217970049918,
-          "marketCap": 1134613738.2144084
+          "marketCap": 1133829168.882523
         },
         "alertSource": "dashboard"
       },
@@ -685,7 +685,7 @@
         "lastChecked": "2026-01-27T19:33:00.993937",
         "alertUrl": "https://treasury.strive.com/?tab=home",
         "alertDate": "2026-12-22",
-        "alertNote": "ASST holds 44,350 Bitcoin in treasury. Share price: $9.62, mNAV: 0.63x. Source: https://treasury.str",
+        "alertNote": "ASST holds 44,350 Bitcoin in treasury. Share price: $10.47, mNAV: 0.67x. Source: https://treasury.st",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -791,10 +791,10 @@
         ],
         "analytics": {
           "totalBtc": 44350.0,
-          "sharePrice": 9.62,
-          "mNAV": 0.6303731906041221,
+          "sharePrice": 10.47,
+          "mNAV": 0.6717731473830747,
           "btcYieldYtd": 97.00046959380137,
-          "marketCap": 1245264064.9799998
+          "marketCap": 1355292594.63
         },
         "alertSource": "dashboard"
       },
@@ -1923,7 +1923,8 @@
         "alertSource": "sec_edgar",
         "lastSecUpdate": "2026-12-22",
         "analytics": {
-          "totalSol": 2643916
+          "totalSol": 2643916,
+          "sharesOutstanding": 39742137
         }
       },
       {
