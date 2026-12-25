@@ -1,7 +1,47 @@
 {
-  "lastUpdated": "2026-12-24T23:17:03.820578-05:00",
-  "lastUpdatedDisplay": "Dec 24, 2026 11:17 PM ET",
+  "lastUpdated": "2026-12-25T10:25:22.870106-05:00",
+  "lastUpdatedDisplay": "Dec 25, 2026 10:25 AM ET",
   "recentChanges": [
+    {
+      "ticker": "PURR",
+      "token": "HYPE",
+      "date": "2026-12-25",
+      "tokens": 3000000,
+      "change": 0,
+      "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
+    },
+    {
+      "ticker": "MTPLF",
+      "token": "BTC",
+      "date": "2026-12-25",
+      "tokens": 44000,
+      "change": 0,
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $155.00, mNAV: 0.68x. Source: https://treasury.strive.com/?tab=home"
+    },
+    {
+      "ticker": "ASST",
+      "token": "BTC",
+      "date": "2026-12-25",
+      "tokens": 44350,
+      "change": 0,
+      "summary": "ASST holds 44,350 Bitcoin in treasury. Share price: $12.15, mNAV: 0.73x. Source: https://treasury.strive.com/?tab=home"
+    },
+    {
+      "ticker": "BMNR",
+      "token": "ETH",
+      "date": "2026-12-25",
+      "tokens": 109,
+      "change": -7,
+      "summary": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.109 Million Tokens, and Total Crypto and Total Cash &amp; Marketable Securi"
+    },
+    {
+      "ticker": "BMNR",
+      "token": "ETH",
+      "date": "2026-12-25",
+      "tokens": 116,
+      "change": 7,
+      "summary": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.116 Million Tokens, and Total Crypto and Total Cash &amp; Marketable Securi"
+    },
     {
       "ticker": "PURR",
       "token": "HYPE",
@@ -38,46 +78,6 @@
       "ticker": "BMNR",
       "token": "ETH",
       "date": "2026-12-25",
-      "tokens": 116,
-      "change": 7,
-      "summary": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.116 Million Tokens, and Total Crypto and Total Cash &amp; Marketable Securi"
-    },
-    {
-      "ticker": "PURR",
-      "token": "HYPE",
-      "date": "2026-12-24",
-      "tokens": 3000000,
-      "change": 0,
-      "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
-    },
-    {
-      "ticker": "MTPLF",
-      "token": "BTC",
-      "date": "2026-12-24",
-      "tokens": 44000,
-      "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $154.00, mNAV: 0.69x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "ASST",
-      "token": "BTC",
-      "date": "2026-12-24",
-      "tokens": 44350,
-      "change": 0,
-      "summary": "ASST holds 44,350 Bitcoin in treasury. Share price: $12.15, mNAV: 0.75x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "BMNR",
-      "token": "ETH",
-      "date": "2026-12-24",
-      "tokens": 109,
-      "change": -7,
-      "summary": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.109 Million Tokens, and Total Crypto and Total Cash &amp; Marketable Securi"
-    },
-    {
-      "ticker": "BMNR",
-      "token": "ETH",
-      "date": "2026-12-24",
       "tokens": 116,
       "change": 7,
       "summary": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.116 Million Tokens, and Total Crypto and Total Cash &amp; Marketable Securi"
@@ -439,7 +439,7 @@
         "analytics": {
           "totalBtc": 855000.0,
           "sharePrice": 65.9,
-          "mNAV": 0.7515492764539538,
+          "mNAV": 0.7488593909141434,
           "btcYieldYtd": -8.702720722106829,
           "marketCap": 29705367765.4
         },
@@ -552,7 +552,7 @@
         "lastChecked": "2026-01-27T19:33:00.751072",
         "alertUrl": "https://treasury.strive.com/?tab=home",
         "alertDate": "2026-12-25",
-        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $158.00, mNAV: 0.70x. Source: https://treasury.",
+        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $155.00, mNAV: 0.68x. Source: https://treasury.",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -658,10 +658,10 @@
         ],
         "analytics": {
           "totalBtc": 44000.0,
-          "sharePrice": 158.0,
-          "mNAV": 0.6957962326047409,
+          "sharePrice": 155.0,
+          "mNAV": 0.6789881945057684,
           "btcYieldYtd": 18.469217970049918,
-          "marketCap": 1225669658.5830805
+          "marketCap": 1200357931.21188
         },
         "alertSource": "dashboard"
       },
@@ -792,7 +792,7 @@
         "analytics": {
           "totalBtc": 44350.0,
           "sharePrice": 12.15,
-          "mNAV": 0.7349754663201603,
+          "mNAV": 0.7323449004465584,
           "btcYieldYtd": 97.00046959380137,
           "marketCap": 1572760747.3500001
         },
