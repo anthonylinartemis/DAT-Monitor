@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T10:25:22.870106-05:00",
-  "lastUpdatedDisplay": "Dec 25, 2026 10:25 AM ET",
+  "lastUpdated": "2026-12-25T16:03:09.693990-05:00",
+  "lastUpdatedDisplay": "Dec 25, 2026 04:03 PM ET",
   "recentChanges": [
     {
       "ticker": "PURR",
@@ -56,7 +56,7 @@
       "date": "2026-12-25",
       "tokens": 44000,
       "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $158.00, mNAV: 0.70x. Source: https://treasury.strive.com/?tab=home"
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $155.00, mNAV: 0.68x. Source: https://treasury.strive.com/?tab=home"
     },
     {
       "ticker": "ASST",
@@ -439,7 +439,7 @@
         "analytics": {
           "totalBtc": 855000.0,
           "sharePrice": 65.9,
-          "mNAV": 0.7488593909141434,
+          "mNAV": 0.7498895537921105,
           "btcYieldYtd": -8.702720722106829,
           "marketCap": 29705367765.4
         },
@@ -659,7 +659,7 @@
         "analytics": {
           "totalBtc": 44000.0,
           "sharePrice": 155.0,
-          "mNAV": 0.6789881945057684,
+          "mNAV": 0.6799222395895911,
           "btcYieldYtd": 18.469217970049918,
           "marketCap": 1200357931.21188
         },
@@ -792,7 +792,7 @@
         "analytics": {
           "totalBtc": 44350.0,
           "sharePrice": 12.15,
-          "mNAV": 0.7323449004465584,
+          "mNAV": 0.733352345287956,
           "btcYieldYtd": 97.00046959380137,
           "marketCap": 1572760747.3500001
         },
