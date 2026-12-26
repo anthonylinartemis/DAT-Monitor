@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-26T14:53:16.820757-05:00",
-  "lastUpdatedDisplay": "Dec 26, 2026 02:53 PM ET",
+  "lastUpdated": "2026-12-26T18:19:13.007377-05:00",
+  "lastUpdatedDisplay": "Dec 26, 2026 06:19 PM ET",
   "recentChanges": [
     {
       "ticker": "PURR",
@@ -24,7 +24,7 @@
       "date": "2026-12-26",
       "tokens": 44350,
       "change": 0,
-      "summary": "ASST holds 44,350 Bitcoin in treasury. Share price: $12.15, mNAV: 0.73x. Source: https://treasury.strive.com/?tab=home"
+      "summary": "ASST holds 44,350 Bitcoin in treasury. Share price: $12.15, mNAV: 0.74x. Source: https://treasury.strive.com/?tab=home"
     },
     {
       "ticker": "BMNR",
@@ -439,7 +439,7 @@
         "analytics": {
           "totalBtc": 855000.0,
           "sharePrice": 65.9,
-          "mNAV": 0.7487565454203013,
+          "mNAV": 0.753616416434555,
           "btcYieldYtd": -8.702720722106829,
           "marketCap": 29705367765.4
         },
@@ -659,7 +659,7 @@
         "analytics": {
           "totalBtc": 44000.0,
           "sharePrice": 155.0,
-          "mNAV": 0.6794452812247149,
+          "mNAV": 0.6838552813084429,
           "btcYieldYtd": 18.469217970049918,
           "marketCap": 1201330984.0095549
         },
@@ -685,7 +685,7 @@
         "lastChecked": "2026-01-27T19:33:00.993937",
         "alertUrl": "https://treasury.strive.com/?tab=home",
         "alertDate": "2026-12-26",
-        "alertNote": "ASST holds 44,350 Bitcoin in treasury. Share price: $12.15, mNAV: 0.73x. Source: https://treasury.st",
+        "alertNote": "ASST holds 44,350 Bitcoin in treasury. Share price: $12.15, mNAV: 0.74x. Source: https://treasury.st",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -792,7 +792,7 @@
         "analytics": {
           "totalBtc": 44350.0,
           "sharePrice": 12.15,
-          "mNAV": 0.7322443229898782,
+          "mNAV": 0.7369970199544873,
           "btcYieldYtd": 97.00046959380137,
           "marketCap": 1572760747.3500001
         },
