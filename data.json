@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-27T12:43:11.639091-05:00",
-  "lastUpdatedDisplay": "Dec 27, 2026 12:43 PM ET",
+  "lastUpdated": "2026-12-27T18:26:39.754573-05:00",
+  "lastUpdatedDisplay": "Dec 27, 2026 06:26 PM ET",
   "recentChanges": [
     {
       "ticker": "PURR",
@@ -16,7 +16,7 @@
       "date": "2026-12-27",
       "tokens": 44000,
       "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $155.00, mNAV: 0.67x. Source: https://treasury.strive.com/?tab=home"
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $155.00, mNAV: 0.68x. Source: https://treasury.strive.com/?tab=home"
     },
     {
       "ticker": "ASST",
@@ -56,7 +56,7 @@
       "date": "2026-12-27",
       "tokens": 44000,
       "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $155.00, mNAV: 0.68x. Source: https://treasury.strive.com/?tab=home"
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $155.00, mNAV: 0.67x. Source: https://treasury.strive.com/?tab=home"
     },
     {
       "ticker": "ASST",
@@ -439,7 +439,7 @@
         "analytics": {
           "totalBtc": 855000.0,
           "sharePrice": 65.9,
-          "mNAV": 0.7423965639182606,
+          "mNAV": 0.7474037099841168,
           "btcYieldYtd": -8.702720722106829,
           "marketCap": 29705367765.4
         },
@@ -552,7 +552,7 @@
         "lastChecked": "2026-01-27T19:33:00.751072",
         "alertUrl": "https://treasury.strive.com/?tab=home",
         "alertDate": "2026-12-27",
-        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $155.00, mNAV: 0.67x. Source: https://treasury.",
+        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $155.00, mNAV: 0.68x. Source: https://treasury.",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -659,9 +659,9 @@
         "analytics": {
           "totalBtc": 44000.0,
           "sharePrice": 155.0,
-          "mNAV": 0.6736740336187091,
+          "mNAV": 0.6786648401406585,
           "btcYieldYtd": 18.469217970049918,
-          "marketCap": 1201330984.0095549
+          "marketCap": 1202123048.9868624
         },
         "alertSource": "dashboard"
       },
@@ -792,7 +792,7 @@
         "analytics": {
           "totalBtc": 44350.0,
           "sharePrice": 12.15,
-          "mNAV": 0.7260245972623712,
+          "mNAV": 0.7309213214426536,
           "btcYieldYtd": 97.00046959380137,
           "marketCap": 1572760747.3500001
         },
