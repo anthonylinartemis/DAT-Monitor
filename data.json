@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-29T14:36:43.718268-05:00",
-  "lastUpdatedDisplay": "Dec 29, 2026 02:36 PM ET",
+  "lastUpdated": "2026-12-29T20:07:09.204717-05:00",
+  "lastUpdatedDisplay": "Dec 29, 2026 08:07 PM ET",
   "recentChanges": [
     {
       "ticker": "PURR",
       "token": "HYPE",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "tokens": 3000000,
       "change": 0,
       "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
@@ -13,23 +13,23 @@
     {
       "ticker": "MTPLF",
       "token": "BTC",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "tokens": 44000,
       "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $160.00, mNAV: 0.72x. Source: https://treasury.strive.com/?tab=home"
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $153.00, mNAV: 0.69x. Source: https://treasury.strive.com/?tab=home"
     },
     {
       "ticker": "ASST",
       "token": "BTC",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "tokens": 44444,
       "change": 0,
-      "summary": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.66, mNAV: 0.74x. Source: https://treasury.strive.com/?tab=home"
+      "summary": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.97, mNAV: 0.75x. Source: https://treasury.strive.com/?tab=home"
     },
     {
       "ticker": "BMNR",
       "token": "ETH",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "tokens": 109,
       "change": -7,
       "summary": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.109 Million Tokens, and Total Crypto and Total Cash &amp; Marketable Securi"
@@ -37,7 +37,7 @@
     {
       "ticker": "BMNR",
       "token": "ETH",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "tokens": 116,
       "change": 7,
       "summary": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.116 Million Tokens, and Total Crypto and Total Cash &amp; Marketable Securi"
@@ -64,7 +64,7 @@
       "date": "2026-12-29",
       "tokens": 44444,
       "change": 0,
-      "summary": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.99, mNAV: 0.75x. Source: https://treasury.strive.com/?tab=home"
+      "summary": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.66, mNAV: 0.74x. Source: https://treasury.strive.com/?tab=home"
     },
     {
       "ticker": "BMNR",
@@ -438,10 +438,10 @@
         ],
         "analytics": {
           "totalBtc": 855000.0,
-          "sharePrice": 61.81,
-          "mNAV": 0.7271696431908692,
+          "sharePrice": 62.61,
+          "mNAV": 0.7320861267343336,
           "btcYieldYtd": -8.702720722106829,
-          "marketCap": 27861741753.86
+          "marketCap": 28222353198.66
         },
         "alertSource": "sec_edgar"
       },
@@ -538,7 +538,7 @@
         "name": "Metaplanet",
         "notes": "Japan TSE - No SEC",
         "tokens": 44000,
-        "lastUpdate": "2026-12-29",
+        "lastUpdate": "2026-12-30",
         "change": 0,
         "cik": "",
         "irUrl": "https://metaplanet.jp/en/shareholders/disclosures",
@@ -551,8 +551,8 @@
         "status": "ok",
         "lastChecked": "2026-01-27T19:33:00.751072",
         "alertUrl": "https://treasury.strive.com/?tab=home",
-        "alertDate": "2026-12-29",
-        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $160.00, mNAV: 0.72x. Source: https://treasury.",
+        "alertDate": "2026-12-30",
+        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $153.00, mNAV: 0.69x. Source: https://treasury.",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -658,10 +658,10 @@
         ],
         "analytics": {
           "totalBtc": 44000.0,
-          "sharePrice": 160.0,
-          "mNAV": 0.723017512722905,
+          "sharePrice": 153.0,
+          "mNAV": 0.6872712253848035,
           "btcYieldYtd": 18.469217970049918,
-          "marketCap": 1234625460.7556014
+          "marketCap": 1180791170.3357525
         },
         "alertSource": "dashboard"
       },
@@ -669,7 +669,7 @@
         "ticker": "ASST",
         "name": "Strive",
         "tokens": 44444,
-        "lastUpdate": "2026-12-29",
+        "lastUpdate": "2026-12-30",
         "change": 0,
         "cik": "0001855631",
         "irUrl": "https://investors.strive.com/overview/default.aspx",
@@ -684,8 +684,8 @@
         "lastErrorTime": "2026-01-20T18:11:08.617945",
         "lastChecked": "2026-01-27T19:33:00.993937",
         "alertUrl": "https://treasury.strive.com/?tab=home",
-        "alertDate": "2026-12-29",
-        "alertNote": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.66, mNAV: 0.74x. Source: https://treasury.st",
+        "alertDate": "2026-12-30",
+        "alertNote": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.97, mNAV: 0.75x. Source: https://treasury.st",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -791,10 +791,10 @@
         ],
         "analytics": {
           "totalBtc": 44444.0,
-          "sharePrice": 11.6646,
-          "mNAV": 0.7395050450451833,
+          "sharePrice": 11.97,
+          "mNAV": 0.7542354090588836,
           "btcYieldYtd": 93.90702042733035,
-          "marketCap": 1538068237.2588
+          "marketCap": 1578337602.66
         },
         "alertSource": "dashboard"
       },
@@ -973,14 +973,14 @@
         "name": "BitMine Immersion",
         "notes": "Largest ETH treasury. 3.48% of supply",
         "tokens": 109,
-        "lastUpdate": "2026-12-29",
+        "lastUpdate": "2026-12-30",
         "change": -7,
         "cik": "0001829311",
         "irUrl": "https://www.bitminetech.io/investor-relations",
         "alertUrl": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226056596/ex99-1.htm",
-        "alertDate": "2026-12-29",
+        "alertDate": "2026-12-30",
         "alertNote": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announ",
-        "lastSecUpdate": "2026-12-29",
+        "lastSecUpdate": "2026-12-30",
         "scrape_config": {
           "method": "sec_edgar",
           "source_url": null,
@@ -1923,7 +1923,8 @@
         "alertSource": "sec_edgar",
         "lastSecUpdate": "2026-12-22",
         "analytics": {
-          "totalSol": 2643916
+          "totalSol": 2643916,
+          "sharesOutstanding": 39742137
         }
       },
       {
@@ -2042,7 +2043,7 @@
         "name": "Hyperliquid Strategies",
         "notes": "fka Sonnet Bio",
         "tokens": 3000000,
-        "lastUpdate": "2026-12-29",
+        "lastUpdate": "2026-12-30",
         "change": 0,
         "cik": "0002078856",
         "irUrl": "https://www.sonnetbio.com/investors/news-events",
@@ -2074,7 +2075,7 @@
           }
         ],
         "alertUrl": "https://www.hypestrat.xyz/dashboard",
-        "alertDate": "2026-12-29",
+        "alertDate": "2026-12-30",
         "alertNote": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard",
         "alertSource": "dashboard",
         "lastSecUpdate": "2026-03-01"
