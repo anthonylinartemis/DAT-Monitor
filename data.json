@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31T06:51:44.260603-05:00",
-  "lastUpdatedDisplay": "Dec 31, 2026 06:51 AM ET",
+  "lastUpdated": "2026-12-31T14:25:28.283020-05:00",
+  "lastUpdatedDisplay": "Dec 31, 2026 02:25 PM ET",
   "recentChanges": [
     {
       "ticker": "PURR",
@@ -16,7 +16,7 @@
       "date": "2026-12-31",
       "tokens": 44000,
       "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $149.00, mNAV: 0.63x. Source: https://treasury.strive.com/?tab=home"
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $149.00, mNAV: 0.65x. Source: https://treasury.strive.com/?tab=home"
     },
     {
       "ticker": "ASST",
@@ -24,7 +24,7 @@
       "date": "2026-12-31",
       "tokens": 44444,
       "change": 0,
-      "summary": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.86, mNAV: 0.70x. Source: https://treasury.strive.com/?tab=home"
+      "summary": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.91, mNAV: 0.73x. Source: https://treasury.strive.com/?tab=home"
     },
     {
       "ticker": "BMNR",
@@ -56,7 +56,7 @@
       "date": "2026-12-31",
       "tokens": 44000,
       "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $149.00, mNAV: 0.64x. Source: https://treasury.strive.com/?tab=home"
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $149.00, mNAV: 0.63x. Source: https://treasury.strive.com/?tab=home"
     },
     {
       "ticker": "ASST",
@@ -64,7 +64,7 @@
       "date": "2026-12-31",
       "tokens": 44444,
       "change": 0,
-      "summary": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.86, mNAV: 0.72x. Source: https://treasury.strive.com/?tab=home"
+      "summary": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.86, mNAV: 0.70x. Source: https://treasury.strive.com/?tab=home"
     },
     {
       "ticker": "BMNR",
@@ -438,10 +438,10 @@
         ],
         "analytics": {
           "totalBtc": 855000.0,
-          "sharePrice": 62.42,
-          "mNAV": 0.6875907735217665,
+          "sharePrice": 63.3,
+          "mNAV": 0.7235321527073658,
           "btcYieldYtd": -8.702720722106829,
-          "marketCap": 28136707980.52
+          "marketCap": 28533380569.8
         },
         "alertSource": "sec_edgar"
       },
@@ -552,7 +552,7 @@
         "lastChecked": "2026-01-27T19:33:00.751072",
         "alertUrl": "https://treasury.strive.com/?tab=home",
         "alertDate": "2026-12-31",
-        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $149.00, mNAV: 0.63x. Source: https://treasury.",
+        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $149.00, mNAV: 0.65x. Source: https://treasury.",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -659,9 +659,9 @@
         "analytics": {
           "totalBtc": 44000.0,
           "sharePrice": 149.0,
-          "mNAV": 0.6312441058224834,
+          "mNAV": 0.6533368541375858,
           "btcYieldYtd": 18.469217970049918,
-          "marketCap": 1151209775.176994
+          "marketCap": 1148276403.935363
         },
         "alertSource": "dashboard"
       },
@@ -685,7 +685,7 @@
         "lastChecked": "2026-01-27T19:33:00.993937",
         "alertUrl": "https://treasury.strive.com/?tab=home",
         "alertDate": "2026-12-31",
-        "alertNote": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.86, mNAV: 0.70x. Source: https://treasury.st",
+        "alertNote": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.91, mNAV: 0.73x. Source: https://treasury.st",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -791,10 +791,10 @@
         ],
         "analytics": {
           "totalBtc": 44444.0,
-          "sharePrice": 11.86,
-          "mNAV": 0.7040204248618238,
+          "sharePrice": 11.915,
+          "mNAV": 0.7339094262728768,
           "btcYieldYtd": 93.90702042733035,
-          "marketCap": 1563833247.08
+          "marketCap": 1571085424.87
         },
         "alertSource": "dashboard"
       },
