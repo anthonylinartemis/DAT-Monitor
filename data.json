@@ -1,7 +1,39 @@
 {
-  "lastUpdated": "2026-12-31T14:25:28.283020-05:00",
-  "lastUpdatedDisplay": "Dec 31, 2026 02:25 PM ET",
+  "lastUpdated": "2026-12-31T20:07:28.557239-05:00",
+  "lastUpdatedDisplay": "Dec 31, 2026 08:07 PM ET",
   "recentChanges": [
+    {
+      "ticker": "MTPLF",
+      "token": "BTC",
+      "date": "2027-01-01",
+      "tokens": 44000,
+      "change": 0,
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $149.51, mNAV: 0.65x. Source: https://treasury.strive.com/?tab=home"
+    },
+    {
+      "ticker": "ASST",
+      "token": "BTC",
+      "date": "2027-01-01",
+      "tokens": 44444,
+      "change": 0,
+      "summary": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.98, mNAV: 0.73x. Source: https://treasury.strive.com/?tab=home"
+    },
+    {
+      "ticker": "BMNR",
+      "token": "ETH",
+      "date": "2027-01-01",
+      "tokens": 109,
+      "change": -7,
+      "summary": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.109 Million Tokens, and Total Crypto and Total Cash &amp; Marketable Securi"
+    },
+    {
+      "ticker": "BMNR",
+      "token": "ETH",
+      "date": "2027-01-01",
+      "tokens": 116,
+      "change": 7,
+      "summary": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.116 Million Tokens, and Total Crypto and Total Cash &amp; Marketable Securi"
+    },
     {
       "ticker": "PURR",
       "token": "HYPE",
@@ -49,38 +81,6 @@
       "tokens": 3000000,
       "change": 0,
       "summary": "PURR holds 3,000,000 HYPE in treasury. Source: https://www.hypestrat.xyz/dashboard"
-    },
-    {
-      "ticker": "MTPLF",
-      "token": "BTC",
-      "date": "2026-12-31",
-      "tokens": 44000,
-      "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $149.00, mNAV: 0.63x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "ASST",
-      "token": "BTC",
-      "date": "2026-12-31",
-      "tokens": 44444,
-      "change": 0,
-      "summary": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.86, mNAV: 0.70x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "BMNR",
-      "token": "ETH",
-      "date": "2026-12-31",
-      "tokens": 109,
-      "change": -7,
-      "summary": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.109 Million Tokens, and Total Crypto and Total Cash &amp; Marketable Securi"
-    },
-    {
-      "ticker": "BMNR",
-      "token": "ETH",
-      "date": "2026-12-31",
-      "tokens": 116,
-      "change": 7,
-      "summary": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.116 Million Tokens, and Total Crypto and Total Cash &amp; Marketable Securi"
     }
   ],
   "tokenConfig": {
@@ -438,10 +438,10 @@
         ],
         "analytics": {
           "totalBtc": 855000.0,
-          "sharePrice": 63.3,
-          "mNAV": 0.7235321527073658,
-          "btcYieldYtd": -8.702720722106829,
-          "marketCap": 28533380569.8
+          "sharePrice": 64.1,
+          "mNAV": 0.7294601819461631,
+          "btcYieldYtd": 0.0,
+          "marketCap": 28893992014.6
         },
         "alertSource": "sec_edgar"
       },
@@ -538,7 +538,7 @@
         "name": "Metaplanet",
         "notes": "Japan TSE - No SEC",
         "tokens": 44000,
-        "lastUpdate": "2026-12-31",
+        "lastUpdate": "2027-01-01",
         "change": 0,
         "cik": "",
         "irUrl": "https://metaplanet.jp/en/shareholders/disclosures",
@@ -551,8 +551,8 @@
         "status": "ok",
         "lastChecked": "2026-01-27T19:33:00.751072",
         "alertUrl": "https://treasury.strive.com/?tab=home",
-        "alertDate": "2026-12-31",
-        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $149.00, mNAV: 0.65x. Source: https://treasury.",
+        "alertDate": "2027-01-01",
+        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $149.51, mNAV: 0.65x. Source: https://treasury.",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -658,10 +658,10 @@
         ],
         "analytics": {
           "totalBtc": 44000.0,
-          "sharePrice": 149.0,
-          "mNAV": 0.6533368541375858,
-          "btcYieldYtd": 18.469217970049918,
-          "marketCap": 1148276403.935363
+          "sharePrice": 149.51010759700034,
+          "mNAV": 0.6522726685507761,
+          "btcYieldYtd": 0.0,
+          "marketCap": 1151460458.688715
         },
         "alertSource": "dashboard"
       },
@@ -669,7 +669,7 @@
         "ticker": "ASST",
         "name": "Strive",
         "tokens": 44444,
-        "lastUpdate": "2026-12-31",
+        "lastUpdate": "2027-01-01",
         "change": 0,
         "cik": "0001855631",
         "irUrl": "https://investors.strive.com/overview/default.aspx",
@@ -684,8 +684,8 @@
         "lastErrorTime": "2026-01-20T18:11:08.617945",
         "lastChecked": "2026-01-27T19:33:00.993937",
         "alertUrl": "https://treasury.strive.com/?tab=home",
-        "alertDate": "2026-12-31",
-        "alertNote": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.91, mNAV: 0.73x. Source: https://treasury.st",
+        "alertDate": "2027-01-01",
+        "alertNote": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.98, mNAV: 0.73x. Source: https://treasury.st",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -791,10 +791,10 @@
         ],
         "analytics": {
           "totalBtc": 44444.0,
-          "sharePrice": 11.915,
-          "mNAV": 0.7339094262728768,
-          "btcYieldYtd": 93.90702042733035,
-          "marketCap": 1571085424.87
+          "sharePrice": 11.98,
+          "mNAV": 0.7346740042043642,
+          "btcYieldYtd": 0.0,
+          "marketCap": 1579656180.44
         },
         "alertSource": "dashboard"
       },
@@ -815,6 +815,14 @@
         "status": "ok",
         "lastChecked": "2026-01-27T19:33:01.966027",
         "filings": [
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1946573/000149315226059060/form8-k.htm",
+            "date": "2027-01-01",
+            "note": "8-K: Item 5.02 - Departure/Election of Officers; Item 9.01 - Financial Statements and Exhibits",
+            "type": "sec_filing",
+            "items": "5.02,9.01",
+            "form": "8-K"
+          },
           {
             "url": "https://www.sec.gov/Archives/edgar/data/1946573/000149315226057684/form8-k.htm",
             "date": "2026-12-22",
@@ -904,11 +912,11 @@
             "form": "8-K"
           }
         ],
-        "alertUrl": "https://www.sec.gov/Archives/edgar/data/1946573/000149315226057684/form8-k.htm",
-        "alertDate": "2026-12-22",
-        "alertNote": "8-K: Item 5.03; Item 5.07 - Submission of Matters to Shareholder Vote; Item 7.01 - Regulation FD Dis",
+        "alertUrl": "https://www.sec.gov/Archives/edgar/data/1946573/000149315226059060/form8-k.htm",
+        "alertDate": "2027-01-01",
+        "alertNote": "8-K: Item 5.02 - Departure/Election of Officers; Item 9.01 - Financial Statements and Exhibits",
         "alertSource": "sec_edgar",
-        "lastSecUpdate": "2026-12-22"
+        "lastSecUpdate": "2027-01-01"
       },
       {
         "ticker": "ABTC",
@@ -973,14 +981,14 @@
         "name": "BitMine Immersion",
         "notes": "Largest ETH treasury. 3.48% of supply",
         "tokens": 109,
-        "lastUpdate": "2026-12-31",
+        "lastUpdate": "2027-01-01",
         "change": -7,
         "cik": "0001829311",
         "irUrl": "https://www.bitminetech.io/investor-relations",
         "alertUrl": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226056596/ex99-1.htm",
-        "alertDate": "2026-12-31",
+        "alertDate": "2027-01-01",
         "alertNote": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announ",
-        "lastSecUpdate": "2026-12-31",
+        "lastSecUpdate": "2027-01-01",
         "scrape_config": {
           "method": "sec_edgar",
           "source_url": null,
@@ -2404,15 +2412,6 @@
       "date": "2026-12-03",
       "sourcePage": "https://xxi.money/",
       "discoveredAt": "2026-12-04T10:04:06.011282"
-    },
-    {
-      "ticker": "BTCS",
-      "token": "ETH",
-      "title": "BTCS Inc. Amends Its Series V Preferred Stock Tender Offer to Address SEC Staff Comments, Narrowing the Price Range to $0.04 to $0.15 per Share",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412889/0/en/btcs-inc-amends-its-series-v-preferred-stock-tender-offer-to-address-sec-staff-comments-narrowing-the-price-range-to-0-04-to-0-15-per-share.html",
-      "date": "2026-12-01",
-      "sourcePage": "https://www.globenewswire.com/search/tag/BTCS",
-      "discoveredAt": "2026-12-01T13:48:02.606370"
     },
     {
       "ticker": "BTCS",
