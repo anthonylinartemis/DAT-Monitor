@@ -1,7 +1,39 @@
 {
-  "lastUpdated": "2027-01-01T23:33:44.714270-05:00",
-  "lastUpdatedDisplay": "Jan 01, 2027 11:33 PM ET",
+  "lastUpdated": "2027-01-02T10:00:12.099073-05:00",
+  "lastUpdatedDisplay": "Jan 02, 2027 10:00 AM ET",
   "recentChanges": [
+    {
+      "ticker": "MTPLF",
+      "token": "BTC",
+      "date": "2027-01-02",
+      "tokens": 44000,
+      "change": 0,
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $149.41, mNAV: 0.69x. Source: https://treasury.strive.com/?tab=home"
+    },
+    {
+      "ticker": "ASST",
+      "token": "BTC",
+      "date": "2027-01-02",
+      "tokens": 44444,
+      "change": 0,
+      "summary": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.98, mNAV: 0.78x. Source: https://treasury.strive.com/?tab=home"
+    },
+    {
+      "ticker": "BMNR",
+      "token": "ETH",
+      "date": "2027-01-02",
+      "tokens": 109,
+      "change": -7,
+      "summary": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.109 Million Tokens, and Total Crypto and Total Cash &amp; Marketable Securi"
+    },
+    {
+      "ticker": "BMNR",
+      "token": "ETH",
+      "date": "2027-01-02",
+      "tokens": 116,
+      "change": 7,
+      "summary": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.116 Million Tokens, and Total Crypto and Total Cash &amp; Marketable Securi"
+    },
     {
       "ticker": "MTPLF",
       "token": "BTC",
@@ -49,38 +81,6 @@
       "tokens": 44444,
       "change": 0,
       "summary": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.98, mNAV: 0.76x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "BMNR",
-      "token": "ETH",
-      "date": "2027-01-01",
-      "tokens": 109,
-      "change": -7,
-      "summary": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.109 Million Tokens, and Total Crypto and Total Cash &amp; Marketable Securi"
-    },
-    {
-      "ticker": "BMNR",
-      "token": "ETH",
-      "date": "2027-01-01",
-      "tokens": 116,
-      "change": 7,
-      "summary": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.116 Million Tokens, and Total Crypto and Total Cash &amp; Marketable Securi"
-    },
-    {
-      "ticker": "MTPLF",
-      "token": "BTC",
-      "date": "2027-01-01",
-      "tokens": 44000,
-      "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $149.00, mNAV: 0.65x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "ASST",
-      "token": "BTC",
-      "date": "2027-01-01",
-      "tokens": 44444,
-      "change": 0,
-      "summary": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.98, mNAV: 0.73x. Source: https://treasury.strive.com/?tab=home"
     }
   ],
   "tokenConfig": {
@@ -439,7 +439,7 @@
         "analytics": {
           "totalBtc": 855000.0,
           "sharePrice": 64.1,
-          "mNAV": 0.7605951335259101,
+          "mNAV": 0.769697679540654,
           "btcYieldYtd": 0.0,
           "marketCap": 28893992014.6
         },
@@ -552,7 +552,7 @@
         "lastChecked": "2026-01-27T19:33:00.751072",
         "alertUrl": "https://treasury.strive.com/?tab=home",
         "alertDate": "2027-01-02",
-        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $149.07, mNAV: 0.68x. Source: https://treasury.",
+        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $149.41, mNAV: 0.69x. Source: https://treasury.",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -658,8 +658,8 @@
         ],
         "analytics": {
           "totalBtc": 44000.0,
-          "sharePrice": 149.0738708864669,
-          "mNAV": 0.6801130887063201,
+          "sharePrice": 149.41267513848157,
+          "mNAV": 0.6882524527546808,
           "btcYieldYtd": 0.0,
           "marketCap": 1151460458.688715
         },
@@ -685,7 +685,7 @@
         "lastChecked": "2026-01-27T19:33:00.993937",
         "alertUrl": "https://treasury.strive.com/?tab=home",
         "alertDate": "2027-01-02",
-        "alertNote": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.98, mNAV: 0.77x. Source: https://treasury.st",
+        "alertNote": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.98, mNAV: 0.78x. Source: https://treasury.st",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -792,7 +792,7 @@
         "analytics": {
           "totalBtc": 44444.0,
           "sharePrice": 11.98,
-          "mNAV": 0.766031493089878,
+          "mNAV": 0.7751990996222382,
           "btcYieldYtd": 0.0,
           "marketCap": 1579656180.44
         },
