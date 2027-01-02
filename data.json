@@ -1,7 +1,39 @@
 {
-  "lastUpdated": "2027-01-01T16:55:49.306227-05:00",
-  "lastUpdatedDisplay": "Jan 01, 2027 04:55 PM ET",
+  "lastUpdated": "2027-01-01T23:33:44.714270-05:00",
+  "lastUpdatedDisplay": "Jan 01, 2027 11:33 PM ET",
   "recentChanges": [
+    {
+      "ticker": "MTPLF",
+      "token": "BTC",
+      "date": "2027-01-02",
+      "tokens": 44000,
+      "change": 0,
+      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $149.07, mNAV: 0.68x. Source: https://treasury.strive.com/?tab=home"
+    },
+    {
+      "ticker": "ASST",
+      "token": "BTC",
+      "date": "2027-01-02",
+      "tokens": 44444,
+      "change": 0,
+      "summary": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.98, mNAV: 0.77x. Source: https://treasury.strive.com/?tab=home"
+    },
+    {
+      "ticker": "BMNR",
+      "token": "ETH",
+      "date": "2027-01-02",
+      "tokens": 109,
+      "change": -7,
+      "summary": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.109 Million Tokens, and Total Crypto and Total Cash &amp; Marketable Securi"
+    },
+    {
+      "ticker": "BMNR",
+      "token": "ETH",
+      "date": "2027-01-02",
+      "tokens": 116,
+      "change": 7,
+      "summary": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.116 Million Tokens, and Total Crypto and Total Cash &amp; Marketable Securi"
+    },
     {
       "ticker": "MTPLF",
       "token": "BTC",
@@ -41,38 +73,6 @@
       "tokens": 44000,
       "change": 0,
       "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $149.00, mNAV: 0.65x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "ASST",
-      "token": "BTC",
-      "date": "2027-01-01",
-      "tokens": 44444,
-      "change": 0,
-      "summary": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.98, mNAV: 0.73x. Source: https://treasury.strive.com/?tab=home"
-    },
-    {
-      "ticker": "BMNR",
-      "token": "ETH",
-      "date": "2027-01-01",
-      "tokens": 109,
-      "change": -7,
-      "summary": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.109 Million Tokens, and Total Crypto and Total Cash &amp; Marketable Securi"
-    },
-    {
-      "ticker": "BMNR",
-      "token": "ETH",
-      "date": "2027-01-01",
-      "tokens": 116,
-      "change": 7,
-      "summary": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.116 Million Tokens, and Total Crypto and Total Cash &amp; Marketable Securi"
-    },
-    {
-      "ticker": "MTPLF",
-      "token": "BTC",
-      "date": "2027-01-01",
-      "tokens": 44000,
-      "change": 0,
-      "summary": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $149.51, mNAV: 0.65x. Source: https://treasury.strive.com/?tab=home"
     },
     {
       "ticker": "ASST",
@@ -439,7 +439,7 @@
         "analytics": {
           "totalBtc": 855000.0,
           "sharePrice": 64.1,
-          "mNAV": 0.7570981234509798,
+          "mNAV": 0.7605951335259101,
           "btcYieldYtd": 0.0,
           "marketCap": 28893992014.6
         },
@@ -538,7 +538,7 @@
         "name": "Metaplanet",
         "notes": "Japan TSE - No SEC",
         "tokens": 44000,
-        "lastUpdate": "2027-01-01",
+        "lastUpdate": "2027-01-02",
         "change": 0,
         "cik": "",
         "irUrl": "https://metaplanet.jp/en/shareholders/disclosures",
@@ -551,8 +551,8 @@
         "status": "ok",
         "lastChecked": "2026-01-27T19:33:00.751072",
         "alertUrl": "https://treasury.strive.com/?tab=home",
-        "alertDate": "2027-01-01",
-        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $149.00, mNAV: 0.68x. Source: https://treasury.",
+        "alertDate": "2027-01-02",
+        "alertNote": "MTPLF holds 44,000 Bitcoin in treasury. Share price: $149.07, mNAV: 0.68x. Source: https://treasury.",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -658,10 +658,10 @@
         ],
         "analytics": {
           "totalBtc": 44000.0,
-          "sharePrice": 149.0,
-          "mNAV": 0.6766506448966781,
+          "sharePrice": 149.0738708864669,
+          "mNAV": 0.6801130887063201,
           "btcYieldYtd": 0.0,
-          "marketCap": 1150889873.0836782
+          "marketCap": 1151460458.688715
         },
         "alertSource": "dashboard"
       },
@@ -669,7 +669,7 @@
         "ticker": "ASST",
         "name": "Strive",
         "tokens": 44444,
-        "lastUpdate": "2027-01-01",
+        "lastUpdate": "2027-01-02",
         "change": 0,
         "cik": "0001855631",
         "irUrl": "https://investors.strive.com/overview/default.aspx",
@@ -684,8 +684,8 @@
         "lastErrorTime": "2026-01-20T18:11:08.617945",
         "lastChecked": "2026-01-27T19:33:00.993937",
         "alertUrl": "https://treasury.strive.com/?tab=home",
-        "alertDate": "2027-01-01",
-        "alertNote": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.98, mNAV: 0.76x. Source: https://treasury.st",
+        "alertDate": "2027-01-02",
+        "alertNote": "ASST holds 44,444 Bitcoin in treasury. Share price: $11.98, mNAV: 0.77x. Source: https://treasury.st",
         "lastSecUpdate": "2026-02-19",
         "filings": [
           {
@@ -792,7 +792,7 @@
         "analytics": {
           "totalBtc": 44444.0,
           "sharePrice": 11.98,
-          "mNAV": 0.7625094881085538,
+          "mNAV": 0.766031493089878,
           "btcYieldYtd": 0.0,
           "marketCap": 1579656180.44
         },
@@ -981,14 +981,14 @@
         "name": "BitMine Immersion",
         "notes": "Largest ETH treasury. 3.48% of supply",
         "tokens": 109,
-        "lastUpdate": "2027-01-01",
+        "lastUpdate": "2027-01-02",
         "change": -7,
         "cik": "0001829311",
         "irUrl": "https://www.bitminetech.io/investor-relations",
         "alertUrl": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226056596/ex99-1.htm",
-        "alertDate": "2027-01-01",
+        "alertDate": "2027-01-02",
         "alertNote": "EX-99.1 2 ex99-1.htm EX-99.1 &nbsp; Exhibit 99.1 &nbsp; Bitmine Immersion Technologies (BMNR) Announ",
-        "lastSecUpdate": "2027-01-01",
+        "lastSecUpdate": "2027-01-02",
         "scrape_config": {
           "method": "sec_edgar",
           "source_url": null,
